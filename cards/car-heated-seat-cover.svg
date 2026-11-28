@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1953" viewBox="0 0 1080 1953" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1947" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">차량용 열선방석 고르는 법과 시거잭</text>
+<text x="64" y="260" font-size="52" font-weight="700" fill="#111111">전원 주의</text>
+<rect x="64" y="296" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="341" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="389" font-size="48" font-weight="700" fill="#111111">사용 전압</text>
+<text x="134" y="441" font-size="39" fill="#333333">승용차는 대개 12V, 일부 화물차·버스는 24V예요.</text>
+<text x="134" y="493" font-size="39" fill="#333333">내 차 전압에 맞는 제품인지</text>
+<rect x="64" y="523" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="563" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="611" font-size="48" font-weight="700" fill="#111111">소비전력</text>
+<text x="134" y="663" font-size="39" fill="#333333">제품 표기를 확인하고, 다른 기기와 소켓을 나눠 쓸</text>
+<text x="134" y="715" font-size="39" fill="#333333">때 합계가 넘치지 않는지</text>
+<rect x="64" y="745" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="785" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="833" font-size="48" font-weight="700" fill="#111111">온도 조절</text>
+<text x="134" y="885" font-size="39" fill="#333333">단계 조절이 되는지, 조절기가 운전 중 손이 닿는</text>
+<text x="134" y="937" font-size="39" fill="#333333">위치인지</text>
+<rect x="64" y="967" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1007" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1055" font-size="48" font-weight="700" fill="#111111">자동 꺼짐</text>
+<text x="134" y="1107" font-size="39" fill="#333333">일정 시간 뒤 꺼지는 기능과 과열 방지 기능이</text>
+<text x="134" y="1159" font-size="39" fill="#333333">표기돼 있는지</text>
+<rect x="64" y="1189" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1229" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1277" font-size="48" font-weight="700" fill="#111111">고정 방식</text>
+<text x="134" y="1329" font-size="39" fill="#333333">끈이나 고리로 시트에 단단히 묶이는지, 바닥이</text>
+<text x="134" y="1381" font-size="39" fill="#333333">미끄럽지 않은지</text>
+<rect x="64" y="1411" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1451" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1499" font-size="48" font-weight="700" fill="#111111">안전 인증</text>
+<text x="134" y="1551" font-size="39" fill="#333333">KC 인증 표시와 인증번호가 있는지</text>
+<rect x="64" y="1581" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1621" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1669" font-size="48" font-weight="700" fill="#111111">전선 길이</text>
+<text x="134" y="1721" font-size="39" fill="#333333">소켓에서 좌석까지 닿는지, 뒷좌석용이면 더 긴</text>
+<text x="134" y="1773" font-size="39" fill="#333333">선이 필요해요</text>
+<rect x="64" y="1843" width="952" height="2" fill="#111111"/>
+<text x="64" y="1899" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1899" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
