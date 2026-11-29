@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1831" viewBox="0 0 1080 1831" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1825" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">겨울 타이어 공기압 경고등이 켜질 때</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">전원 방식</text>
+<text x="134" y="371" font-size="39" fill="#333333">충전식, 시거잭 연결식 등 어떤 방식인지. 차 안에</text>
+<text x="134" y="423" font-size="39" fill="#333333">두고 쓸 때 편한 쪽으로 고르세요</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">압력 단위</text>
+<text x="134" y="593" font-size="39" fill="#333333">압력 표시 단위가 내 차 스티커와 같은 단위로</text>
+<text x="134" y="645" font-size="39" fill="#333333">보이는지, 단위 전환이 되는지</text>
+<rect x="64" y="675" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="715" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="763" font-size="48" font-weight="700" fill="#111111">자동 정지</text>
+<text x="134" y="815" font-size="39" fill="#333333">목표 공기압을 입력하면 알아서 멈추는 기능이</text>
+<text x="134" y="867" font-size="39" fill="#333333">있는지</text>
+<rect x="64" y="897" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="937" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="985" font-size="48" font-weight="700" fill="#111111">사용 시간</text>
+<text x="134" y="1037" font-size="39" fill="#333333">연속 작동 시간과 휴식 안내. 장시간 쓰면 열이</text>
+<text x="134" y="1089" font-size="39" fill="#333333">나는 제품도 있어요</text>
+<rect x="64" y="1119" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1159" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1207" font-size="48" font-weight="700" fill="#111111">호스와 연결부</text>
+<text x="134" y="1259" font-size="39" fill="#333333">호스 길이, 밸브에 끼우는 방식이 내 차 밸브에</text>
+<text x="134" y="1311" font-size="39" fill="#333333">맞는지</text>
+<rect x="64" y="1341" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1381" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1429" font-size="48" font-weight="700" fill="#111111">표시창과 조명</text>
+<text x="134" y="1481" font-size="39" fill="#333333">어두운 곳에서도 숫자를 볼 수 있는지</text>
+<rect x="64" y="1511" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1551" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1599" font-size="48" font-weight="700" fill="#111111">보관</text>
+<text x="134" y="1651" font-size="39" fill="#333333">트렁크에 둘 수 있는 크기인지</text>
+<rect x="64" y="1721" width="952" height="2" fill="#111111"/>
+<text x="64" y="1777" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1777" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
