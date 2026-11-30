@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1571" viewBox="0 0 1080 1571" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1565" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">겨울 이불 극세사·차렵 차이</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">촉감</text>
+<text x="134" y="371" font-size="39" fill="#333333">부드럽고 포근함</text>
+<rect x="64" y="401" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="441" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="489" font-size="48" font-weight="700" fill="#111111">무게</text>
+<text x="134" y="541" font-size="39" fill="#333333">제품마다 다름, 두꺼우면 무거움</text>
+<rect x="64" y="571" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="611" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="659" font-size="48" font-weight="700" fill="#111111">정전기·먼지</text>
+<text x="134" y="711" font-size="39" fill="#333333">생기기 쉽다는 의견이 많음</text>
+<rect x="64" y="741" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="781" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="829" font-size="48" font-weight="700" fill="#111111">세탁</text>
+<text x="134" y="881" font-size="39" fill="#333333">세탁망·찬물 등 표기 확인</text>
+<rect x="64" y="911" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="951" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="999" font-size="48" font-weight="700" fill="#111111">건조</text>
+<text x="134" y="1051" font-size="39" fill="#333333">두꺼우면 오래 걸림</text>
+<rect x="64" y="1081" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1121" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1169" font-size="48" font-weight="700" fill="#111111">크기</text>
+<text x="134" y="1221" font-size="39" fill="#333333">침대 크기보다 여유 있게</text>
+<rect x="64" y="1251" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1291" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1339" font-size="48" font-weight="700" fill="#111111">소재 표기</text>
+<text x="134" y="1391" font-size="39" fill="#333333">겉감·충전재 혼용률</text>
+<rect x="64" y="1461" width="952" height="2" fill="#111111"/>
+<text x="64" y="1517" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1517" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
