@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1779" viewBox="0 0 1080 1779" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1773" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">출퇴근길 귀가 시릴 때</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">형태</text>
+<text x="134" y="371" font-size="39" fill="#333333">머리 위 밴드형, 목 뒤로 거는 형, 밴드 없이 귀에</text>
+<text x="134" y="423" font-size="39" fill="#333333">끼우는 형, 머리띠처럼 두르는 형</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">크기 조절</text>
+<text x="134" y="593" font-size="39" fill="#333333">밴드 길이를 조절할 수 있는지, 어린이용·성인용</text>
+<text x="134" y="645" font-size="39" fill="#333333">구분이 있는지</text>
+<rect x="64" y="675" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="715" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="763" font-size="48" font-weight="700" fill="#111111">귀 덮개 크기</text>
+<text x="134" y="815" font-size="39" fill="#333333">귀 전체를 감싸는지, 귓바퀴만 덮는지</text>
+<rect x="64" y="845" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="885" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="933" font-size="48" font-weight="700" fill="#111111">안감 소재</text>
+<text x="134" y="985" font-size="39" fill="#333333">털 안감은 포근한 편, 플리스는 얇고 가벼운 편.</text>
+<text x="134" y="1037" font-size="39" fill="#333333">소재 표기를 확인</text>
+<rect x="64" y="1067" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1107" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1155" font-size="48" font-weight="700" fill="#111111">휴대</text>
+<text x="134" y="1207" font-size="39" fill="#333333">접어서 주머니나 가방에 넣을 수 있는지</text>
+<rect x="64" y="1237" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1277" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1325" font-size="48" font-weight="700" fill="#111111">간섭</text>
+<text x="134" y="1377" font-size="39" fill="#333333">안경다리, 마스크 끈, 이어폰과 겹치는 자리가</text>
+<text x="134" y="1429" font-size="39" fill="#333333">눌리지 않는지</text>
+<rect x="64" y="1459" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1499" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1547" font-size="48" font-weight="700" fill="#111111">세탁</text>
+<text x="134" y="1599" font-size="39" fill="#333333">손세탁이 되는지, 덮개만 분리되는지</text>
+<rect x="64" y="1669" width="952" height="2" fill="#111111"/>
+<text x="64" y="1725" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1725" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
