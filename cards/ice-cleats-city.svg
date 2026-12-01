@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1831" viewBox="0 0 1080 1831" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1825" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">빙판길에 미끄러질까 걱정될 때</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">형태</text>
+<text x="134" y="371" font-size="39" fill="#333333">고무 밴드에 징이 박힌 도시형, 앞꿈치만 끼우는</text>
+<text x="134" y="423" font-size="39" fill="#333333">간이형, 체인이 달린 산행용</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">신발 치수</text>
+<text x="134" y="593" font-size="39" fill="#333333">내 신발 치수가 제품의 적용 범위 안에 있는지</text>
+<rect x="64" y="623" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="663" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="711" font-size="48" font-weight="700" fill="#111111">신발 종류</text>
+<text x="134" y="763" font-size="39" fill="#333333">운동화, 구두, 방한화 가운데 어디에 맞게 안내된</text>
+<text x="134" y="815" font-size="39" fill="#333333">제품인지</text>
+<rect x="64" y="845" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="885" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="933" font-size="48" font-weight="700" fill="#111111">징</text>
+<text x="134" y="985" font-size="39" fill="#333333">징의 개수와 위치(앞꿈치와 뒤꿈치 양쪽에</text>
+<text x="134" y="1037" font-size="39" fill="#333333">있는지), 소재 표기</text>
+<rect x="64" y="1067" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1107" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1155" font-size="48" font-weight="700" fill="#111111">밴드</text>
+<text x="134" y="1207" font-size="39" fill="#333333">추운 날씨에 쓰는 물건이라 사용 온도나 소재</text>
+<text x="134" y="1259" font-size="39" fill="#333333">안내가 있는지</text>
+<rect x="64" y="1289" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1329" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1377" font-size="48" font-weight="700" fill="#111111">신고 벗기</text>
+<text x="134" y="1429" font-size="39" fill="#333333">장갑을 낀 채로 당겨 끼울 수 있는 손잡이가 있는지</text>
+<rect x="64" y="1459" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1499" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1547" font-size="48" font-weight="700" fill="#111111">휴대</text>
+<text x="134" y="1599" font-size="39" fill="#333333">주머니가 함께 들어 있는지. 젖은 채로 가방에 넣게</text>
+<text x="134" y="1651" font-size="39" fill="#333333">돼요</text>
+<rect x="64" y="1721" width="952" height="2" fill="#111111"/>
+<text x="64" y="1777" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1777" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
