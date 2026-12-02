@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1675" viewBox="0 0 1080 1675" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1669" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">겨울에 워셔액이 얼어 안 나올 때</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">어는점</text>
+<text x="134" y="371" font-size="39" fill="#333333">병에 적힌 온도가 사는 지역의 겨울 최저기온보다</text>
+<text x="134" y="423" font-size="39" fill="#333333">여유 있게 낮은지</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">용도 표기</text>
+<text x="134" y="593" font-size="39" fill="#333333">사계절용인지 겨울용인지</text>
+<rect x="64" y="623" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="663" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="711" font-size="48" font-weight="700" fill="#111111">쓰는 방법</text>
+<text x="134" y="763" font-size="39" fill="#333333">그대로 넣는 제품인지, 물에 타서 쓰는 농축형인지</text>
+<rect x="64" y="793" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="833" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="881" font-size="48" font-weight="700" fill="#111111">주성분</text>
+<text x="134" y="933" font-size="39" fill="#333333">에탄올 계열인지 성분 표기를 확인</text>
+<rect x="64" y="963" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1003" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1051" font-size="48" font-weight="700" fill="#111111">부가 기능</text>
+<text x="134" y="1103" font-size="39" fill="#333333">발수나 기름막 제거 기능은 와이퍼 떨림이 생길 수</text>
+<text x="134" y="1155" font-size="39" fill="#333333">있어 필요할 때만</text>
+<rect x="64" y="1185" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1225" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1273" font-size="48" font-weight="700" fill="#111111">안전 표시</text>
+<text x="134" y="1325" font-size="39" fill="#333333">겉면에 안전기준 확인 표시와 신고번호가 있는지</text>
+<rect x="64" y="1355" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1395" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1443" font-size="48" font-weight="700" fill="#111111">용량</text>
+<text x="134" y="1495" font-size="39" fill="#333333">통에 다 넣고 남는 양을 보관할 자리가 있는지</text>
+<rect x="64" y="1565" width="952" height="2" fill="#111111"/>
+<text x="64" y="1621" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1621" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
