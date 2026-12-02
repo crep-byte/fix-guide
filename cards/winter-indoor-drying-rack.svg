@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1231" viewBox="0 0 1080 1231" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1225" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">겨울 실내 빨래 잘 마르게</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">날개 접이식</text>
+<text x="134" y="371" font-size="39" fill="#333333">양이 많고 펼 자리가 있을 때</text>
+<rect x="64" y="401" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="441" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="489" font-size="48" font-weight="700" fill="#111111">스탠드 행거형</text>
+<text x="134" y="541" font-size="39" fill="#333333">옷걸이째 널 옷이 많을 때</text>
+<rect x="64" y="571" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="611" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="659" font-size="48" font-weight="700" fill="#111111">원형 집게형</text>
+<text x="134" y="711" font-size="39" fill="#333333">양말·속옷 같은 작은 빨래</text>
+<rect x="64" y="741" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="781" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="829" font-size="48" font-weight="700" fill="#111111">문·창틀 걸이형</text>
+<text x="134" y="881" font-size="39" fill="#333333">바닥 공간이 좁을 때</text>
+<rect x="64" y="911" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="951" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="999" font-size="48" font-weight="700" fill="#111111">천장·벽 설치형</text>
+<text x="134" y="1051" font-size="39" fill="#333333">고정 자리를 마련할 수 있을 때</text>
+<rect x="64" y="1121" width="952" height="2" fill="#111111"/>
+<text x="64" y="1177" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1177" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
