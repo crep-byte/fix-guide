@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1675" viewBox="0 0 1080 1675" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1669" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">책장 선반이 휠 때</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">선반 두께</text>
+<text x="134" y="371" font-size="39" fill="#333333">두꺼울수록 덜 휘는 편이에요. 상세 페이지의 두께</text>
+<text x="134" y="423" font-size="39" fill="#333333">표기를 확인하세요</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">칸 하나의 폭</text>
+<text x="134" y="593" font-size="39" fill="#333333">폭이 좁을수록 휨이 적어요. 넓은 칸이 많으면</text>
+<text x="134" y="645" font-size="39" fill="#333333">무게를 덜 올리세요</text>
+<rect x="64" y="675" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="715" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="763" font-size="48" font-weight="700" fill="#111111">칸당 하중 표기</text>
+<text x="134" y="815" font-size="39" fill="#333333">표기가 있는지, 어떤 조건의 값인지 확인하세요</text>
+<rect x="64" y="845" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="885" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="933" font-size="48" font-weight="700" fill="#111111">재질</text>
+<text x="134" y="985" font-size="39" fill="#333333">원목, 합판, 파티클보드 등 재질과 마감 표기</text>
+<rect x="64" y="1015" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1055" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1103" font-size="48" font-weight="700" fill="#111111">뒤판</text>
+<text x="134" y="1155" font-size="39" fill="#333333">뒤판이 있는지, 두께와 고정 방식</text>
+<rect x="64" y="1185" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1225" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1273" font-size="48" font-weight="700" fill="#111111">벽 고정 부품</text>
+<text x="134" y="1325" font-size="39" fill="#333333">넘어짐 방지 고정 장치가 함께 오는지</text>
+<rect x="64" y="1355" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1395" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1443" font-size="48" font-weight="700" fill="#111111">높이와 깊이</text>
+<text x="134" y="1495" font-size="39" fill="#333333">꽂을 책 크기에 맞는 깊이, 손이 닿는 높이</text>
+<rect x="64" y="1565" width="952" height="2" fill="#111111"/>
+<text x="64" y="1621" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1621" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
