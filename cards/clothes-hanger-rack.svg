@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1779" viewBox="0 0 1080 1779" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1773" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">행거가 휘거나 쓰러질 때</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">고정 방식</text>
+<text x="134" y="371" font-size="39" fill="#333333">스탠드형은 이동이 쉽고, 천장 고정형은 흔들림이</text>
+<text x="134" y="423" font-size="39" fill="#333333">적어요. 천장 재질과 높이 범위를 확인하세요</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">하중 표기</text>
+<text x="134" y="593" font-size="39" fill="#333333">봉 하나당, 전체 기준 가운데 어떤 값인지 제품</text>
+<text x="134" y="645" font-size="39" fill="#333333">표기를 확인하세요</text>
+<rect x="64" y="675" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="715" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="763" font-size="48" font-weight="700" fill="#111111">봉 굵기와 재질</text>
+<text x="134" y="815" font-size="39" fill="#333333">굵고 두꺼운 봉일수록 덜 휘는 편이에요</text>
+<rect x="64" y="845" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="885" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="933" font-size="48" font-weight="700" fill="#111111">폭과 높이</text>
+<text x="134" y="985" font-size="39" fill="#333333">긴 코트가 바닥에 닿지 않는 높이, 놓을 자리에</text>
+<text x="134" y="1037" font-size="39" fill="#333333">맞는 폭인지</text>
+<rect x="64" y="1067" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1107" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1155" font-size="48" font-weight="700" fill="#111111">보강 구조</text>
+<text x="134" y="1207" font-size="39" fill="#333333">가운데 받침 기둥이나 아래 선반이 있으면 휨과</text>
+<text x="134" y="1259" font-size="39" fill="#333333">흔들림이 줄어요</text>
+<rect x="64" y="1289" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1329" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1377" font-size="48" font-weight="700" fill="#111111">바퀴</text>
+<text x="134" y="1429" font-size="39" fill="#333333">바퀴 잠금 여부, 바닥 긁힘 방지</text>
+<rect x="64" y="1459" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1499" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1547" font-size="48" font-weight="700" fill="#111111">조립 방식</text>
+<text x="134" y="1599" font-size="39" fill="#333333">연결부가 나사 고정인지 끼우는 방식인지</text>
+<rect x="64" y="1669" width="952" height="2" fill="#111111"/>
+<text x="64" y="1725" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1725" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
