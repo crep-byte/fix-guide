@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1779" viewBox="0 0 1080 1779" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1773" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">집에서 고기 구울 때 연기·기름 튐</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">형태</text>
+<text x="134" y="371" font-size="39" fill="#333333">평평한 판형, 기름이 흘러내리게 기울거나 홈이 난</text>
+<text x="134" y="423" font-size="39" fill="#333333">형, 뚜껑이 있는 형</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">판 분리</text>
+<text x="134" y="593" font-size="39" fill="#333333">굽는 판을 떼어 물로 씻을 수 있는지, 식기세척기</text>
+<text x="134" y="645" font-size="39" fill="#333333">사용 표기가 있는지</text>
+<rect x="64" y="675" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="715" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="763" font-size="48" font-weight="700" fill="#111111">기름받이</text>
+<text x="134" y="815" font-size="39" fill="#333333">기름이 모이는 통의 위치와 크기, 빼서 비우기</text>
+<text x="134" y="867" font-size="39" fill="#333333">쉬운지</text>
+<rect x="64" y="897" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="937" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="985" font-size="48" font-weight="700" fill="#111111">크기</text>
+<text x="134" y="1037" font-size="39" fill="#333333">함께 먹는 인원에 맞는 판 넓이와 보관할 자리</text>
+<rect x="64" y="1067" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1107" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1155" font-size="48" font-weight="700" fill="#111111">온도 조절</text>
+<text x="134" y="1207" font-size="39" fill="#333333">단계 조절이 되는지, 보온에 가까운 낮은 단계가</text>
+<text x="134" y="1259" font-size="39" fill="#333333">있는지</text>
+<rect x="64" y="1289" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1329" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1377" font-size="48" font-weight="700" fill="#111111">소비전력</text>
+<text x="134" y="1429" font-size="39" fill="#333333">표기된 소비전력과 우리 집 콘센트 사정</text>
+<rect x="64" y="1459" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1499" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1547" font-size="48" font-weight="700" fill="#111111">전원선</text>
+<text x="134" y="1599" font-size="39" fill="#333333">선 길이가 식탁까지 닿는지, 본체에서 분리되는지</text>
+<rect x="64" y="1669" width="952" height="2" fill="#111111"/>
+<text x="64" y="1725" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1725" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
