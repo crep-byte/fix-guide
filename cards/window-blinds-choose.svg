@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1953" viewBox="0 0 1080 1953" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1947" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">블라인드 종류별 차이와 창문 치수 재는</text>
+<text x="64" y="260" font-size="52" font-weight="700" fill="#111111">법</text>
+<rect x="64" y="296" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="341" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="389" font-size="48" font-weight="700" fill="#111111">종류</text>
+<text x="134" y="441" font-size="39" fill="#333333">콤비는 빛 조절, 우드는 분위기와 각도 조절,</text>
+<text x="134" y="493" font-size="39" fill="#333333">암막은 빛 차단, 롤은 단순하고 깔끔함</text>
+<rect x="64" y="523" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="563" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="611" font-size="48" font-weight="700" fill="#111111">설치 방식</text>
+<text x="134" y="663" font-size="39" fill="#333333">안쪽 설치인지 바깥 설치인지, 재는 기준이 판매</text>
+<text x="134" y="715" font-size="39" fill="#333333">페이지에 어떻게 적혀 있는지</text>
+<rect x="64" y="745" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="785" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="833" font-size="48" font-weight="700" fill="#111111">치수 입력 방법</text>
+<text x="134" y="885" font-size="39" fill="#333333">내가 잰 값을 그대로 넣는지, 업체가 여유를 빼고</text>
+<text x="134" y="937" font-size="39" fill="#333333">만드는지 안내 확인</text>
+<rect x="64" y="967" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1007" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1055" font-size="48" font-weight="700" fill="#111111">차광 정도</text>
+<text x="134" y="1107" font-size="39" fill="#333333">암막·차광 표기가 있는지, 원단 색에 따라 차이가</text>
+<text x="134" y="1159" font-size="39" fill="#333333">있는지 제품 표기를 확인하세요</text>
+<rect x="64" y="1189" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1229" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1277" font-size="48" font-weight="700" fill="#111111">작동 방식</text>
+<text x="134" y="1329" font-size="39" fill="#333333">줄을 당기는 방식, 줄 없는 방식, 전동 방식 가운데</text>
+<text x="134" y="1381" font-size="39" fill="#333333">집 상황에 맞는 것</text>
+<rect x="64" y="1411" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1451" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1499" font-size="48" font-weight="700" fill="#111111">고정 부품</text>
+<text x="134" y="1551" font-size="39" fill="#333333">나사·브라켓이 함께 오는지, 무타공 설치가 가능한</text>
+<text x="134" y="1603" font-size="39" fill="#333333">제품인지</text>
+<rect x="64" y="1633" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1673" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1721" font-size="48" font-weight="700" fill="#111111">관리</text>
+<text x="134" y="1773" font-size="39" fill="#333333">먼지를 털기 쉬운지, 원단을 빼서 빨 수 있는지</text>
+<rect x="64" y="1843" width="952" height="2" fill="#111111"/>
+<text x="64" y="1899" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1899" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
