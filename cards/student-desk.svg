@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1623" viewBox="0 0 1080 1623" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1617" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">학생 책상 고르는 법</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">높이 조절</text>
+<text x="134" y="371" font-size="39" fill="#333333">조절 범위와 방식(단계식, 손잡이 돌림식, 전동식)</text>
+<rect x="64" y="401" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="441" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="489" font-size="48" font-weight="700" fill="#111111">상판 크기</text>
+<text x="134" y="541" font-size="39" fill="#333333">책과 노트북을 함께 펼 수 있는 폭과 깊이</text>
+<rect x="64" y="571" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="611" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="659" font-size="48" font-weight="700" fill="#111111">상판 각도</text>
+<text x="134" y="711" font-size="39" fill="#333333">기울일 수 있는지, 물건이 미끄러지지 않게 턱이</text>
+<text x="134" y="763" font-size="39" fill="#333333">있는지</text>
+<rect x="64" y="793" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="833" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="881" font-size="48" font-weight="700" fill="#111111">수납</text>
+<text x="134" y="933" font-size="39" fill="#333333">서랍, 위쪽 책장, 옆 선반 가운데 무엇이 필요한지</text>
+<rect x="64" y="963" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1003" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1051" font-size="48" font-weight="700" fill="#111111">흔들림</text>
+<text x="134" y="1103" font-size="39" fill="#333333">다리 구조와 가로 보강대가 있는지</text>
+<rect x="64" y="1133" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1173" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1221" font-size="48" font-weight="700" fill="#111111">모서리 마감</text>
+<text x="134" y="1273" font-size="39" fill="#333333">둥글게 처리되었는지</text>
+<rect x="64" y="1303" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1343" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1391" font-size="48" font-weight="700" fill="#111111">조립과 이동</text>
+<text x="134" y="1443" font-size="39" fill="#333333">조립 난이도, 나중에 방을 옮길 때 분해가 쉬운지</text>
+<rect x="64" y="1513" width="952" height="2" fill="#111111"/>
+<text x="64" y="1569" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1569" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
