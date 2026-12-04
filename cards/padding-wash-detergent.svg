@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1401" viewBox="0 0 1080 1401" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1395" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">패딩 집에서 빨아도 될까</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">세제 성질</text>
+<text x="134" y="371" font-size="39" fill="#333333">중성 표기가 있는지</text>
+<rect x="64" y="401" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="441" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="489" font-size="48" font-weight="700" fill="#111111">용도 표기</text>
+<text x="134" y="541" font-size="39" fill="#333333">다운·기능성 의류에 쓸 수 있다고 안내돼 있는지</text>
+<rect x="64" y="571" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="611" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="659" font-size="48" font-weight="700" fill="#111111">형태</text>
+<text x="134" y="711" font-size="39" fill="#333333">액체형인지, 찬물에도 잘 풀리는지</text>
+<rect x="64" y="741" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="781" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="829" font-size="48" font-weight="700" fill="#111111">사용량 안내</text>
+<text x="134" y="881" font-size="39" fill="#333333">세탁기·손세탁별 사용량 안내가 있는지</text>
+<rect x="64" y="911" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="951" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="999" font-size="48" font-weight="700" fill="#111111">첨가 성분</text>
+<text x="134" y="1051" font-size="39" fill="#333333">표백 성분이나 유연 성분이 들어 있는지</text>
+<rect x="64" y="1081" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1121" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1169" font-size="48" font-weight="700" fill="#111111">용량</text>
+<text x="134" y="1221" font-size="39" fill="#333333">한 해에 빠는 횟수에 비해 너무 많지 않은지</text>
+<rect x="64" y="1291" width="952" height="2" fill="#111111"/>
+<text x="64" y="1347" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1347" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
