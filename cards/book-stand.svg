@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1623" viewBox="0 0 1080 1623" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1617" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">공부할 때 고개가 숙여질 때</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">크기</text>
+<text x="134" y="371" font-size="39" fill="#333333">주로 보는 책 크기(문제집, 전공서, 소설책)가 다</text>
+<text x="134" y="423" font-size="39" fill="#333333">올라가는지</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">각도 조절</text>
+<text x="134" y="593" font-size="39" fill="#333333">몇 단계로 조절되는지, 필기할 때 낮출 수 있는지</text>
+<rect x="64" y="623" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="663" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="711" font-size="48" font-weight="700" fill="#111111">높이 조절</text>
+<text x="134" y="763" font-size="39" fill="#333333">받침을 올릴 수 있는 제품인지</text>
+<rect x="64" y="793" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="833" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="881" font-size="48" font-weight="700" fill="#111111">책 고정 집게</text>
+<text x="134" y="933" font-size="39" fill="#333333">두꺼운 책도 잡히는지, 쪽을 넘기기 편한지</text>
+<rect x="64" y="963" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1003" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1051" font-size="48" font-weight="700" fill="#111111">받침 턱</text>
+<text x="134" y="1103" font-size="39" fill="#333333">책이 아래로 미끄러지지 않을 만큼 턱이 있는지</text>
+<rect x="64" y="1133" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1173" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1221" font-size="48" font-weight="700" fill="#111111">재질과 무게</text>
+<text x="134" y="1273" font-size="39" fill="#333333">원목, 플라스틱, 금속 가운데 흔들림이 적은 것</text>
+<rect x="64" y="1303" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1343" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1391" font-size="48" font-weight="700" fill="#111111">접이식</text>
+<text x="134" y="1443" font-size="39" fill="#333333">들고 다니거나 서랍에 넣어 둘 수 있는지</text>
+<rect x="64" y="1513" width="952" height="2" fill="#111111"/>
+<text x="64" y="1569" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1569" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
