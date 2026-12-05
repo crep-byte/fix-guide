@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1623" viewBox="0 0 1080 1623" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1617" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">이사 박스 몇 개 필요할까</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">크기 구성</text>
+<text x="134" y="371" font-size="39" fill="#333333">작은 박스는 책·그릇, 중간은 생활용품, 큰 박스는</text>
+<text x="134" y="423" font-size="39" fill="#333333">이불·옷처럼 가벼운 짐</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">골판지 두께</text>
+<text x="134" y="593" font-size="39" fill="#333333">겹 수나 두께 표기, 무거운 짐에는 튼튼한 것</text>
+<rect x="64" y="623" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="663" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="711" font-size="48" font-weight="700" fill="#111111">손잡이 구멍</text>
+<text x="134" y="763" font-size="39" fill="#333333">들기 편한 손잡이가 있는지</text>
+<rect x="64" y="793" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="833" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="881" font-size="48" font-weight="700" fill="#111111">같은 규격 여부</text>
+<text x="134" y="933" font-size="39" fill="#333333">같은 크기끼리 묶음이면 쌓기 쉬워요</text>
+<rect x="64" y="963" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1003" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1051" font-size="48" font-weight="700" fill="#111111">수량</text>
+<text x="134" y="1103" font-size="39" fill="#333333">묶음 수량과 낱개 구매 가능 여부</text>
+<rect x="64" y="1133" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1173" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1221" font-size="48" font-weight="700" fill="#111111">테이프·마커</text>
+<text x="134" y="1273" font-size="39" fill="#333333">박스 테이프, 이름 쓸 마커가 함께 있는지</text>
+<rect x="64" y="1303" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1343" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1391" font-size="48" font-weight="700" fill="#111111">재사용 상자</text>
+<text x="134" y="1443" font-size="39" fill="#333333">접어 두었다 다시 쓰는 플라스틱 상자도 있는지</text>
+<rect x="64" y="1513" width="952" height="2" fill="#111111"/>
+<text x="64" y="1569" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1569" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
