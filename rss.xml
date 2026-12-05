@@ -6,7 +6,80 @@
     <description>집안 물건이 고장 나거나 불편할 때, 안 사도 되는 경우부터 확인하는 생활 해결법. 직접 해 볼 순서와 사야 할 때 고르는 기준을 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://duruguide.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 17:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:00:00 +0900</lastBuildDate>
+    <item>
+      <title>거실등이 깜빡일 때, LED등 교체 전 크기와 전기 안전 확인</title>
+      <link>https://duruguide.com/posts/led-room-light-replace</link>
+      <guid isPermaLink="true">https://duruguide.com/posts/led-room-light-replace</guid>
+      <description>&lt;p&gt;&lt;strong&gt;이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;안 사도 되는 경우&lt;/strong&gt; 형광등이면 램프만, LED등이면 같은 표기의 컨버터만 바꿔도 깜빡임이 해결될 때가 있어요.&lt;/p&gt;
+&lt;h2&gt;이런 상황이죠&lt;/h2&gt;
+&lt;p&gt;저녁에 거실등을 켰는데 한쪽이 깜빡이거나, 켜질 때 한참 뜸을 들이거나, 일부만 어둡게 들어오는 경우가 있어요. 겨울에는 해가 짧아 불을 켜 두는 시간이 길어지니 더 눈에 띄지요. 등을 통째로 바꿔야 하는지, 부품만 바꾸면 되는지부터 헷갈리기 쉬워요.&lt;/p&gt;
+&lt;h2&gt;왜 생기나&lt;/h2&gt;
+&lt;p&gt;깜빡임의 원인은 등의 방식에 따라 달라요.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;형광등 방식&lt;/strong&gt; — 램프가 오래됐거나 안정기가 노후되면 깜빡이거나 늦게 켜져요. 램프 양 끝이 검게 변했다면 램프 쪽일 가능성이 커요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LED 방식&lt;/strong&gt; — LED 칩에 전원을 바꿔 주는 컨버터(전원 장치)가 고장 나거나, LED 모듈 일부가 나가면 깜빡임이나 부분 소등이 생겨요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;접촉 문제&lt;/strong&gt; — 스위치나 등기구 안의 전선 연결부가 헐거워져도 비슷한 증상이 나타나요.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;어떤 경우든 원인은 등기구 안을 열어 봐야 정확히 알 수 있어요.&lt;/p&gt;
+&lt;h2&gt;사기 전에 먼저 해볼 것&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;차단기부터 내려요.&lt;/strong&gt; 벽 스위치만 끄지 말고 분전반에서 해당 차단기를 내린 뒤 작업하세요. 등이 식을 때까지 기다리는 것도 잊지 마세요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;형광등이면 램프만 바꿔 봐요.&lt;/strong&gt; 램프 교체로 해결되는 경우가 많아요. 그래도 깜빡이면 안정기 쪽을 의심해요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LED등이면 컨버터를 확인해요.&lt;/strong&gt; 등기구 안의 컨버터 표기(출력 전압·전류)를 사진으로 남겨 두면, 같은 표기의 컨버터만 구해 바꾸는 방법도 있어요. 등 전체를 사지 않아도 되는 경우예요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;기존 등기구 몸체에 LED 모듈만 붙이는 방식&lt;/strong&gt;도 있어요. 형광등 소켓과 안정기를 걷어내는 작업이 필요하니, 배선 작업이 낯설면 무리하지 마세요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;아파트라면 관리사무소에 물어보세요.&lt;/strong&gt; 단지에 따라 전기 작업을 도와주거나 업체를 안내해 주기도 해요.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;고를 때 체크리스트&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;확인 항목&lt;/th&gt;
+&lt;th&gt;보는 기준&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;크기&lt;/td&gt;
+&lt;td&gt;기존 등의 가로·세로를 재고, 천장에 남는 자국이나 구멍을 가릴 수 있는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;고정 위치&lt;/td&gt;
+&lt;td&gt;천장 고정 브래킷 구멍 간격이 기존과 맞는지, 새 브래킷이 함께 오는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;밝기&lt;/td&gt;
+&lt;td&gt;소비전력(W)보다 광속(lm) 표기를 보고, 방 크기에 맞게 안내됐는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;색온도&lt;/td&gt;
+&lt;td&gt;주광색·주백색·전구색 중 어떤 빛인지, 색 바꾸기 기능이 있는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;인증 표시&lt;/td&gt;
+&lt;td&gt;KC 등 안전 인증 표시가 제품 정보에 있는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;교체 부품&lt;/td&gt;
+&lt;td&gt;컨버터만 따로 구할 수 있는 구조인지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;스위치 연동&lt;/td&gt;
+&lt;td&gt;벽 스위치 개수와 등의 회로 구성이 맞는지(두 개로 나눠 켜는 등)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;밝기는 숫자가 크다고 다 좋은 건 아니에요. 거실에서 TV를 자주 본다면 너무 밝은 주광색보다 색 바꾸기 기능이 있는 제품이 편할 수 있어요.&lt;/p&gt;
+&lt;h3&gt;이런 분께는 맞지 않아요&lt;/h3&gt;
+&lt;p&gt;천장 배선에서 탄 냄새가 나거나 그을음이 보인다면 새 등을 달기 전에 전기 공사 업체에 점검을 맡기세요. 사다리 작업이 불안하거나 혼자 계신다면 직접 교체보다 설치를 함께 맡기는 쪽이 안전해요.&lt;/p&gt;
+&lt;h2&gt;추천 제품 찾기&lt;/h2&gt;
+&lt;p&gt;먼저 깜빡임 원인이 램프·컨버터·등기구 중 어디인지 정하고, 기존 등 크기와 고정 구멍 간격을 재 두세요. 쿠팡에서는 크기, 광속(lm), 색온도, 안전 인증 표시, 브래킷 포함 여부를 비교하면 돼요. 현재 가격은 쿠팡에서 확인해 주세요.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://duruguide.com/cards/led-room-light-replace.svg" alt="거실등이 깜빡일 때 체크리스트: 크기, 고정 위치, 밝기, 색온도, 인증 표시, 교체 부품, 스위치 연동"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://duruguide.com/posts/led-room-light-replace"&gt;원문 보기&lt;/a&gt;&lt;/p&gt;</description>
+      <category>이사·인테리어</category>
+      <pubDate>Sat, 05 Dec 2026 21:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>이사 박스 몇 개 필요할까, 크기별 나눠 담는 법과 고르는 기준</title>
       <link>https://duruguide.com/posts/moving-boxes</link>
@@ -1418,83 +1491,6 @@
 &lt;p&gt;&lt;a href="https://duruguide.com/posts/winter-earmuffs"&gt;원문 보기&lt;/a&gt;&lt;/p&gt;</description>
       <category>겨울용품</category>
       <pubDate>Tue, 01 Dec 2026 05:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>욕실 온풍기 설치 전 확인할 것, 방수 등급과 전기 용량</title>
-      <link>https://duruguide.com/posts/bathroom-heater</link>
-      <guid isPermaLink="true">https://duruguide.com/posts/bathroom-heater</guid>
-      <description>&lt;p&gt;&lt;strong&gt;이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;안 사도 되는 경우&lt;/strong&gt; 샤워 시간이 짧고 미리 데우기·바닥 매트·환풍기 조절로 견딜 만하다면 공사가 필요한 온풍기를 꼭 들이지 않아도 돼요.&lt;/p&gt;
-&lt;h2&gt;이런 상황이죠&lt;/h2&gt;
-&lt;p&gt;겨울 아침 샤워하러 욕실에 들어가면 바닥과 공기가 차가워서 몸이 움츠러들죠. 특히 나이 드신 부모님이나 어린아이가 있는 집은 욕실이 추운 게 늘 마음에 걸려요. 그래서 욕실 온풍기를 알아보는데, 욕실은 물을 쓰는 곳이라 일반 히터와는 따져 볼 게 달라요. 설치 전에 물과 전기 두 가지를 먼저 확인해야 해요.&lt;/p&gt;
-&lt;h2&gt;왜 생기나&lt;/h2&gt;
-&lt;p&gt;욕실이 유난히 추운 데는 이유가 있어요.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;난방이 없는 공간&lt;/strong&gt; — 많은 집에서 욕실 바닥에는 난방이 들어오지 않아요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;타일과 젖은 몸&lt;/strong&gt; — 타일은 차갑게 느껴지고, 젖은 몸에서 물이 마르면서 체온을 빼앗아요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;환기 구조&lt;/strong&gt; — 환풍기나 창문 틈으로 찬 공기가 들어오기도 해요.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;그런데 욕실은 물이 튀고 습기가 많아서, 욕실용으로 만들지 않은 전열기를 들여놓으면 감전이나 누전 위험이 있어요. 일반 이동식 히터를 욕실 안에서 쓰는 건 피하세요.&lt;/p&gt;
-&lt;h2&gt;사기 전에 먼저 해볼 것&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;미리 데워 두기&lt;/strong&gt; — 샤워 전 뜨거운 물을 잠깐 틀어 욕실에 김이 차게 하면 공기가 덜 차가워요. 화상에 주의하고 물을 아끼는 선에서 해 보세요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;바닥 냉기 줄이기&lt;/strong&gt; — 욕실화나 물 빠짐이 좋은 바닥 매트로 발에 닿는 냉기를 줄여요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;환풍기 점검&lt;/strong&gt; — 샤워하는 동안 찬바람이 들어온다면 잠시 끄고, 다 씻은 뒤에는 꼭 돌려 습기를 빼요. 창문 틈이 있다면 그쪽도 확인해 보세요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;욕실 문 밖 준비&lt;/strong&gt; — 수건과 옷을 문 앞에 두고, 문 밖 공간을 따뜻하게 해 두는 것만으로도 체감이 달라요.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;샤워 시간이 짧고 이런 방법으로 견딜 만하다면 공사가 필요한 온풍기를 꼭 들이지 않아도 돼요.&lt;/p&gt;
-&lt;h2&gt;고를 때 체크리스트&lt;/h2&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;확인할 것&lt;/th&gt;
-&lt;th&gt;보는 기준&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;욕실 전용 여부&lt;/td&gt;
-&lt;td&gt;욕실 설치용으로 안내된 제품인지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;방수 등급&lt;/td&gt;
-&lt;td&gt;IP 뒤 숫자 표기, 물이 튀는 위치에 맞는 등급인지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;설치 방식&lt;/td&gt;
-&lt;td&gt;벽걸이형인지, 천장 환풍기 자리에 바꿔 다는 형태인지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;소비전력&lt;/td&gt;
-&lt;td&gt;표기된 소비전력과 집 콘센트·회로 여유&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;전원 방식&lt;/td&gt;
-&lt;td&gt;콘센트형인지 전기 공사가 필요한 직결형인지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;안전 기능&lt;/td&gt;
-&lt;td&gt;과열 차단, 타이머, 누전 관련 안내가 있는지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;설치 위치&lt;/td&gt;
-&lt;td&gt;샤워기와 욕조에서 떨어진 위치에 달 수 있는지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;설치 서비스&lt;/td&gt;
-&lt;td&gt;설치 포함인지, 따로 기사를 불러야 하는지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;온풍기는 소비전력이 큰 편이라 멀티탭에 연결하지 말고, 설명서가 안내하는 방식으로만 연결하세요. 욕실 콘센트에 누전차단 장치가 있는지 모르겠다면 설치 전에 전기 기사에게 점검을 받아 보세요. 직결형은 전문 설치를 받는 게 안전해요. 사용 중 젖은 손으로 만지지 말고, 이상한 냄새나 소리가 나면 바로 끄세요.&lt;/p&gt;
-&lt;h3&gt;이런 분께는 맞지 않아요&lt;/h3&gt;
-&lt;p&gt;임대 집이라 벽이나 천장에 구멍을 낼 수 없거나, 욕실에 콘센트가 없는 집은 설치가 어려울 수 있어요. 이 경우 먼저 집주인이나 관리사무소와 상의하세요.&lt;/p&gt;
-&lt;h2&gt;추천 제품 찾기&lt;/h2&gt;
-&lt;p&gt;먼저 벽에 달지 천장에 달지, 전기 공사가 가능한지를 정하세요. 쿠팡에서 욕실 온풍기를 볼 때는 욕실 전용 여부, 방수 등급, 소비전력, 전원 방식, 설치 서비스 포함 여부 표기를 비교해 보세요. 현재 가격은 쿠팡에서 확인해 주세요.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://duruguide.com/cards/bathroom-heater.svg" alt="욕실 온풍기 설치 전 확인할 것 체크리스트: 욕실 전용 여부, 방수 등급, 설치 방식, 소비전력, 전원 방식, 안전 기능, 설치 위치"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://duruguide.com/posts/bathroom-heater"&gt;원문 보기&lt;/a&gt;&lt;/p&gt;</description>
-      <category>겨울용품</category>
-      <pubDate>Mon, 30 Nov 2026 21:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

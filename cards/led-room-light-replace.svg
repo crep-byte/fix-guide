@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1831" viewBox="0 0 1080 1831" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1825" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">거실등이 깜빡일 때</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">크기</text>
+<text x="134" y="371" font-size="39" fill="#333333">기존 등의 가로·세로를 재고, 천장에 남는 자국이나</text>
+<text x="134" y="423" font-size="39" fill="#333333">구멍을 가릴 수 있는지</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">고정 위치</text>
+<text x="134" y="593" font-size="39" fill="#333333">천장 고정 브래킷 구멍 간격이 기존과 맞는지, 새</text>
+<text x="134" y="645" font-size="39" fill="#333333">브래킷이 함께 오는지</text>
+<rect x="64" y="675" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="715" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="763" font-size="48" font-weight="700" fill="#111111">밝기</text>
+<text x="134" y="815" font-size="39" fill="#333333">소비전력(W)보다 광속(lm) 표기를 보고, 방 크기에</text>
+<text x="134" y="867" font-size="39" fill="#333333">맞게 안내됐는지</text>
+<rect x="64" y="897" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="937" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="985" font-size="48" font-weight="700" fill="#111111">색온도</text>
+<text x="134" y="1037" font-size="39" fill="#333333">주광색·주백색·전구색 중 어떤 빛인지, 색 바꾸기</text>
+<text x="134" y="1089" font-size="39" fill="#333333">기능이 있는지</text>
+<rect x="64" y="1119" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1159" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1207" font-size="48" font-weight="700" fill="#111111">인증 표시</text>
+<text x="134" y="1259" font-size="39" fill="#333333">KC 등 안전 인증 표시가 제품 정보에 있는지</text>
+<rect x="64" y="1289" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1329" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1377" font-size="48" font-weight="700" fill="#111111">교체 부품</text>
+<text x="134" y="1429" font-size="39" fill="#333333">컨버터만 따로 구할 수 있는 구조인지</text>
+<rect x="64" y="1459" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1499" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1547" font-size="48" font-weight="700" fill="#111111">스위치 연동</text>
+<text x="134" y="1599" font-size="39" fill="#333333">벽 스위치 개수와 등의 회로 구성이 맞는지(두 개로</text>
+<text x="134" y="1651" font-size="39" fill="#333333">나눠 켜는 등)</text>
+<rect x="64" y="1721" width="952" height="2" fill="#111111"/>
+<text x="64" y="1777" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1777" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
