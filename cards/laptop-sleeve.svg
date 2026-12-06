@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1797" viewBox="0 0 1080 1797" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1791" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">노트북 파우치 사이즈 재는 법과 충격</text>
+<text x="64" y="260" font-size="52" font-weight="700" fill="#111111">보호·수납 고르는 기준</text>
+<rect x="64" y="296" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="341" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="389" font-size="48" font-weight="700" fill="#111111">내부 치수</text>
+<text x="134" y="441" font-size="39" fill="#333333">파우치 안쪽 가로·세로가 노트북 실제 크기보다</text>
+<text x="134" y="493" font-size="39" fill="#333333">조금 여유 있는지</text>
+<rect x="64" y="523" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="563" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="611" font-size="48" font-weight="700" fill="#111111">두께 여유</text>
+<text x="134" y="663" font-size="39" fill="#333333">노트북 두께와 케이스를 씌운 상태까지 고려했는지</text>
+<rect x="64" y="693" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="733" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="781" font-size="48" font-weight="700" fill="#111111">쿠션</text>
+<text x="134" y="833" font-size="39" fill="#333333">모서리와 바닥 쪽에 완충재가 들어 있는지</text>
+<rect x="64" y="863" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="903" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="951" font-size="48" font-weight="700" fill="#111111">여닫는 방식</text>
+<text x="134" y="1003" font-size="39" fill="#333333">지퍼형은 잘 빠지지 않고, 덮개형은 꺼내기 편한지</text>
+<rect x="64" y="1033" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1073" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1121" font-size="48" font-weight="700" fill="#111111">앞주머니</text>
+<text x="134" y="1173" font-size="39" fill="#333333">충전기나 마우스를 넣을 칸이 필요한지</text>
+<rect x="64" y="1203" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1243" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1291" font-size="48" font-weight="700" fill="#111111">겉감</text>
+<text x="134" y="1343" font-size="39" fill="#333333">비 오는 날을 대비해 생활 방수 정도의 표기가</text>
+<text x="134" y="1395" font-size="39" fill="#333333">있는지</text>
+<rect x="64" y="1425" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1465" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1513" font-size="48" font-weight="700" fill="#111111">손잡이</text>
+<text x="134" y="1565" font-size="39" fill="#333333">가방 없이 들고 다닐 일이 있다면 손잡이나 끈이</text>
+<text x="134" y="1617" font-size="39" fill="#333333">있는지</text>
+<rect x="64" y="1687" width="952" height="2" fill="#111111"/>
+<text x="64" y="1743" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1743" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
