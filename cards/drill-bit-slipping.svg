@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2005" viewBox="0 0 1080 2005" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1999" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">전동드릴 비트가 헛도는 원인과 비트</text>
+<text x="64" y="260" font-size="52" font-weight="700" fill="#111111">규격 고르는 법</text>
+<rect x="64" y="296" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="341" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="389" font-size="48" font-weight="700" fill="#111111">나사 홈 종류</text>
+<text x="134" y="441" font-size="39" fill="#333333">십자(PH, PZ), 별(T), 육각 등. 나사 머리와 같아야</text>
+<text x="134" y="493" font-size="39" fill="#333333">합니다.</text>
+<rect x="64" y="523" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="563" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="611" font-size="48" font-weight="700" fill="#111111">비트 번호</text>
+<text x="134" y="663" font-size="39" fill="#333333">십자는 번호, 별은 T 숫자가 나사 크기와 맞아야</text>
+<text x="134" y="715" font-size="39" fill="#333333">합니다.</text>
+<rect x="64" y="745" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="785" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="833" font-size="48" font-weight="700" fill="#111111">비트 길이</text>
+<text x="134" y="885" font-size="39" fill="#333333">깊은 곳에는 긴 비트가 필요하지만, 길수록</text>
+<text x="134" y="937" font-size="39" fill="#333333">흔들림이 커집니다.</text>
+<rect x="64" y="967" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1007" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1055" font-size="48" font-weight="700" fill="#111111">자루(샹크) 규격</text>
+<text x="134" y="1107" font-size="39" fill="#333333">사용하는 드릴이나 홀더에 들어가는 규격인지</text>
+<text x="134" y="1159" font-size="39" fill="#333333">확인합니다. 흔히 육각 6.35mm(1/4인치)가</text>
+<text x="134" y="1211" font-size="39" fill="#333333">쓰입니다.</text>
+<rect x="64" y="1241" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1281" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1329" font-size="48" font-weight="700" fill="#111111">임팩트 대응 여부</text>
+<text x="134" y="1381" font-size="39" fill="#333333">임팩트 드라이버에는 임팩트용 표기가 있는 비트를</text>
+<text x="134" y="1433" font-size="39" fill="#333333">씁니다.</text>
+<rect x="64" y="1463" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1503" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1551" font-size="48" font-weight="700" fill="#111111">자석 여부</text>
+<text x="134" y="1603" font-size="39" fill="#333333">자석이 있으면 나사가 비트에 붙어 작업이</text>
+<text x="134" y="1655" font-size="39" fill="#333333">편합니다.</text>
+<rect x="64" y="1685" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1725" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1773" font-size="48" font-weight="700" fill="#111111">세트 구성</text>
+<text x="134" y="1825" font-size="39" fill="#333333">자주 쓰는 크기가 들어 있는지 봅니다.</text>
+<rect x="64" y="1895" width="952" height="2" fill="#111111"/>
+<text x="64" y="1951" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1951" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
