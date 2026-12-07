@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1727" viewBox="0 0 1080 1727" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1721" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">장거리 운전에 머리 기댈 곳이 아쉬울 때</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">두께</text>
+<text x="134" y="371" font-size="39" fill="#333333">머리와 헤드레스트 사이 빈 공간만 채우는</text>
+<text x="134" y="423" font-size="39" fill="#333333">정도인지, 너무 두껍지 않은지</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">고정 방식</text>
+<text x="134" y="593" font-size="39" fill="#333333">밴드로 헤드레스트에 묶는지, 운전 중에 위아래로</text>
+<text x="134" y="645" font-size="39" fill="#333333">흘러내리지 않는지</text>
+<rect x="64" y="675" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="715" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="763" font-size="48" font-weight="700" fill="#111111">위치 조절</text>
+<text x="134" y="815" font-size="39" fill="#333333">밴드를 따라 높이를 바꿀 수 있는지</text>
+<rect x="64" y="845" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="885" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="933" font-size="48" font-weight="700" fill="#111111">속 재료</text>
+<text x="134" y="985" font-size="39" fill="#333333">메모리폼, 솜 등 눌렸다가 돌아오는 정도</text>
+<rect x="64" y="1015" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1055" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1103" font-size="48" font-weight="700" fill="#111111">커버</text>
+<text x="134" y="1155" font-size="39" fill="#333333">겉감을 벗겨 세탁할 수 있는지</text>
+<rect x="64" y="1185" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1225" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1273" font-size="48" font-weight="700" fill="#111111">겉감</text>
+<text x="134" y="1325" font-size="39" fill="#333333">여름에 덥지 않은 통기성 소재인지</text>
+<rect x="64" y="1355" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1395" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1443" font-size="48" font-weight="700" fill="#111111">크기</text>
+<text x="134" y="1495" font-size="39" fill="#333333">헤드레스트 폭에 맞는지, 시야나 뒷좌석 승객을</text>
+<text x="134" y="1547" font-size="39" fill="#333333">가리지 않는지</text>
+<rect x="64" y="1617" width="952" height="2" fill="#111111"/>
+<text x="64" y="1673" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1673" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
