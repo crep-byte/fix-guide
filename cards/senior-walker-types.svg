@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1231" viewBox="0 0 1080 1231" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1225" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">어르신 보행보조기 종류와 고르는 법</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">지팡이(단각)</text>
+<text x="134" y="371" font-size="39" fill="#333333">균형이 조금 불안하지만 비교적 잘 걸으시는 분</text>
+<rect x="64" y="401" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="441" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="489" font-size="48" font-weight="700" fill="#111111">지팡이(사각·네발)</text>
+<text x="134" y="541" font-size="39" fill="#333333">단각 지팡이로는 불안하신 분</text>
+<rect x="64" y="571" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="611" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="659" font-size="48" font-weight="700" fill="#111111">워커(바퀴 없는 보행기)</text>
+<text x="134" y="711" font-size="39" fill="#333333">체중을 많이 의지해야 하는 분, 주로 실내</text>
+<rect x="64" y="741" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="781" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="829" font-size="48" font-weight="700" fill="#111111">보행차(바퀴·브레이크)</text>
+<text x="134" y="881" font-size="39" fill="#333333">실외 보행, 중간에 앉아 쉬셔야 하는 분</text>
+<rect x="64" y="911" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="951" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="999" font-size="48" font-weight="700" fill="#111111">보행보조차(실버카)</text>
+<text x="134" y="1051" font-size="39" fill="#333333">장보기·짐 운반이 필요한 분</text>
+<rect x="64" y="1121" width="952" height="2" fill="#111111"/>
+<text x="64" y="1177" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1177" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
