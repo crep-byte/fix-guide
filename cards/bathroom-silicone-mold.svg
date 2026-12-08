@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1987" viewBox="0 0 1080 1987" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1981" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">욕실 실리콘 곰팡이</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">욕실, 주방 등 사용 장소 표기</text>
+<text x="134" y="371" font-size="39" fill="#333333">물이 자주 닿는 곳에 쓸 수 있는 제품인지</text>
+<text x="134" y="423" font-size="39" fill="#333333">확인합니다.</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">곰팡이 방지 표기</text>
+<text x="134" y="593" font-size="39" fill="#333333">곰팡이 방지 성분이 들어 있다고 적힌 제품이</text>
+<text x="134" y="645" font-size="39" fill="#333333">있습니다. 완전히 막아 주는 것은 아니니 환기와</text>
+<text x="134" y="697" font-size="39" fill="#333333">청소는 계속 필요합니다.</text>
+<rect x="64" y="727" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="767" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="815" font-size="48" font-weight="700" fill="#111111">접착 가능한 재질</text>
+<text x="134" y="867" font-size="39" fill="#333333">타일, 도기, 욕조 재질에 붙는지 설명을</text>
+<text x="134" y="919" font-size="39" fill="#333333">확인합니다.</text>
+<rect x="64" y="949" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="989" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1037" font-size="48" font-weight="700" fill="#111111">경화 시간</text>
+<text x="134" y="1089" font-size="39" fill="#333333">물을 쓸 수 있기까지 걸리는 시간이 제품마다</text>
+<text x="134" y="1141" font-size="39" fill="#333333">다릅니다.</text>
+<rect x="64" y="1171" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1211" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1259" font-size="48" font-weight="700" fill="#111111">색상</text>
+<text x="134" y="1311" font-size="39" fill="#333333">기존 줄눈과 어울리는 색인지 봅니다. 투명, 흰색</text>
+<text x="134" y="1363" font-size="39" fill="#333333">등이 있습니다.</text>
+<rect x="64" y="1393" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1433" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1481" font-size="48" font-weight="700" fill="#111111">용량과 건 사용 여부</text>
+<text x="134" y="1533" font-size="39" fill="#333333">건에 끼워 쓰는 제품인지, 짜서 쓰는 튜브형인지</text>
+<text x="134" y="1585" font-size="39" fill="#333333">확인합니다.</text>
+<rect x="64" y="1615" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1655" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1703" font-size="48" font-weight="700" fill="#111111">냄새와 환기</text>
+<text x="134" y="1755" font-size="39" fill="#333333">냄새가 나는 제품이 있어 환기가 필요한지</text>
+<text x="134" y="1807" font-size="39" fill="#333333">설명서를 봅니다.</text>
+<rect x="64" y="1877" width="952" height="2" fill="#111111"/>
+<text x="64" y="1933" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1933" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
