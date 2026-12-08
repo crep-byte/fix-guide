@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1987" viewBox="0 0 1080 1987" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1981" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">밤중 화장실 가시다 넘어질까 걱정될 때</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">좌석 높이</text>
+<text x="134" y="371" font-size="39" fill="#333333">앉고 일어설 때 무릎과 허리에 부담이 적은</text>
+<text x="134" y="423" font-size="39" fill="#333333">높이여야 해요. 높이 조절 여부를 확인합니다.</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">팔걸이</text>
+<text x="134" y="593" font-size="39" fill="#333333">일어설 때 짚을 수 있어야 해요. 고정형인지, 걷어</text>
+<text x="134" y="645" font-size="39" fill="#333333">올릴 수 있는지 확인합니다.</text>
+<rect x="64" y="675" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="715" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="763" font-size="48" font-weight="700" fill="#111111">안정성</text>
+<text x="134" y="815" font-size="39" fill="#333333">다리 끝에 미끄럼 방지 처리가 되어 있는지, 앉았을</text>
+<text x="134" y="867" font-size="39" fill="#333333">때 흔들리지 않는지 봅니다.</text>
+<rect x="64" y="897" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="937" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="985" font-size="48" font-weight="700" fill="#111111">사용 가능한 체중</text>
+<text x="134" y="1037" font-size="39" fill="#333333">제품 설명서에 적힌 사용 가능 체중 범위를</text>
+<text x="134" y="1089" font-size="39" fill="#333333">확인하세요.</text>
+<rect x="64" y="1119" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1159" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1207" font-size="48" font-weight="700" fill="#111111">통 분리와 세척</text>
+<text x="134" y="1259" font-size="39" fill="#333333">뚜껑이 있는지, 통을 빼내서 씻기 쉬운지가 매일</text>
+<text x="134" y="1311" font-size="39" fill="#333333">쓰는 데 중요해요.</text>
+<rect x="64" y="1341" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1381" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1429" font-size="48" font-weight="700" fill="#111111">냄새와 위생</text>
+<text x="134" y="1481" font-size="39" fill="#333333">뚜껑이 잘 닫히는지, 표면이 닦기 쉬운 재질인지</text>
+<text x="134" y="1533" font-size="39" fill="#333333">확인합니다.</text>
+<rect x="64" y="1563" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1603" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1651" font-size="48" font-weight="700" fill="#111111">놓을 자리</text>
+<text x="134" y="1703" font-size="39" fill="#333333">침대 옆에 두었을 때 이동 공간이 충분한지 재어</text>
+<text x="134" y="1755" font-size="39" fill="#333333">봅니다.</text>
+<text x="134" y="1837" font-size="30" fill="#3D3D3D">외 2가지는 본문 표에서</text>
+<rect x="64" y="1877" width="952" height="2" fill="#111111"/>
+<text x="64" y="1933" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1933" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
