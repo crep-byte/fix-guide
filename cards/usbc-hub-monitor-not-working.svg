@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2005" viewBox="0 0 1080 2005" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1999" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">노트북 USB-C 허브로 모니터가 안 나올</text>
+<text x="64" y="260" font-size="52" font-weight="700" fill="#111111">때 확인할 것</text>
+<rect x="64" y="296" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="341" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="389" font-size="48" font-weight="700" fill="#111111">영상 출력</text>
+<text x="134" y="441" font-size="39" fill="#333333">내 노트북 포트가 영상 출력을 지원하는지 먼저</text>
+<text x="134" y="493" font-size="39" fill="#333333">확인하고, 허브가 그 방식을 지원하는지 보세요</text>
+<rect x="64" y="523" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="563" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="611" font-size="48" font-weight="700" fill="#111111">HDMI 규격</text>
+<text x="134" y="663" font-size="39" fill="#333333">모니터 해상도와 주사율을 낼 수 있는 규격인지</text>
+<text x="134" y="715" font-size="39" fill="#333333">제품 표기를 확인하세요</text>
+<rect x="64" y="745" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="785" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="833" font-size="48" font-weight="700" fill="#111111">모니터 수</text>
+<text x="134" y="885" font-size="39" fill="#333333">허브가 동시에 몇 개의 화면을 지원하는지, 복제나</text>
+<text x="134" y="937" font-size="39" fill="#333333">확장 여부</text>
+<rect x="64" y="967" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1007" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1055" font-size="48" font-weight="700" fill="#111111">충전 통과</text>
+<text x="134" y="1107" font-size="39" fill="#333333">노트북을 허브로 충전할 수 있는지, 지원하는</text>
+<text x="134" y="1159" font-size="39" fill="#333333">전력이 내 충전기와 맞는지</text>
+<rect x="64" y="1189" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1229" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1277" font-size="48" font-weight="700" fill="#111111">포트 구성</text>
+<text x="134" y="1329" font-size="39" fill="#333333">USB-A, SD카드, 랜 포트 등 실제로 쓸 포트가</text>
+<text x="134" y="1381" font-size="39" fill="#333333">있는지</text>
+<rect x="64" y="1411" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1451" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1499" font-size="48" font-weight="700" fill="#111111">케이블</text>
+<text x="134" y="1551" font-size="39" fill="#333333">허브 본체에 케이블이 붙어 있는지, 길이가</text>
+<text x="134" y="1603" font-size="39" fill="#333333">적당한지</text>
+<rect x="64" y="1633" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1673" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1721" font-size="48" font-weight="700" fill="#111111">발열</text>
+<text x="134" y="1773" font-size="39" fill="#333333">장시간 쓸 때 열이 나는 제품이 있어요. 사용</text>
+<text x="134" y="1825" font-size="39" fill="#333333">후기보다 제품의 방열 설명을 보세요</text>
+<rect x="64" y="1895" width="952" height="2" fill="#111111"/>
+<text x="64" y="1951" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1951" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>

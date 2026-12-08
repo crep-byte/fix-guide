@@ -6,7 +6,75 @@
     <description>집안 물건이 고장 나거나 불편할 때, 안 사도 되는 경우부터 확인하는 생활 해결법. 직접 해 볼 순서와 사야 할 때 고르는 기준을 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://duruguide.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 21:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0900</lastBuildDate>
+    <item>
+      <title>노트북 USB-C 허브로 모니터가 안 나올 때 확인할 것</title>
+      <link>https://duruguide.com/posts/usbc-hub-monitor-not-working</link>
+      <guid isPermaLink="true">https://duruguide.com/posts/usbc-hub-monitor-not-working</guid>
+      <description>&lt;p&gt;&lt;strong&gt;이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;안 사도 되는 경우&lt;/strong&gt; 다른 포트에 꽂거나 케이블을 바꾸고, 재부팅·디스플레이 설정 확인으로 화면이 나온다면 허브를 새로 살 필요는 없어요.&lt;/p&gt;
+&lt;h2&gt;이런 상황이죠&lt;/h2&gt;
+&lt;p&gt;노트북에 USB-C 허브를 꽂고 HDMI 케이블로 모니터를 연결했는데 화면이 안 나오거나, 나와도 깜빡이거나 해상도가 낮게 잡히는 경우가 있어요. 허브가 불량인가 싶어 교환하기 전에 확인해 볼 것이 몇 가지 있어요. 같은 USB-C 모양이어도 기능이 모두 같은 것은 아니에요.&lt;/p&gt;
+&lt;h2&gt;왜 생기나&lt;/h2&gt;
+&lt;p&gt;가장 흔한 원인은 노트북의 USB-C 포트가 영상 출력을 지원하지 않는 경우예요. 모양이 같아도 어떤 포트는 충전과 데이터만 되고 영상은 안 나가요. 영상 출력은 보통 DisplayPort 방식을 쓰는 기능이 있어야 가능해요. 이 외에 케이블 문제, 허브와 모니터의 HDMI 규격 차이, 절전이나 드라이버 문제도 원인이 될 수 있어요. 노트북 종류에 따라 외부 모니터 연결 수에 제한이 있는 경우도 있어요.&lt;/p&gt;
+&lt;h2&gt;사기 전에 먼저 해볼 것&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;노트북 사양을 확인해요.&lt;/strong&gt; 제조사 사양 페이지나 설명서에서 USB-C 포트가 영상 출력을 지원하는지 보세요. 포트 옆에 DisplayPort 모양의 아이콘이 있는 경우도 있어요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;다른 포트로 바꿔 꽂아요.&lt;/strong&gt; 포트가 여러 개면 영상을 지원하는 포트가 따로 있을 수 있어요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;케이블을 바꿔 봐요.&lt;/strong&gt; HDMI 케이블이 오래됐거나 불량일 수 있어요. 모니터 입력 설정이 맞는지도 보세요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;노트북과 모니터를 직접 연결해 봐요.&lt;/strong&gt; 노트북에 HDMI 포트가 있다면 허브 없이 연결해 어느 쪽이 문제인지 가려내세요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;재부팅하고 업데이트해요.&lt;/strong&gt; 드라이버나 시스템 업데이트로 해결되는 경우도 있어요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;디스플레이 설정을 확인해요.&lt;/strong&gt; 화면 확장인지 복제인지, 해상도와 주사율 설정이 맞는지 보세요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;맥북을 쓴다면 연결 가능 수를 확인해요.&lt;/strong&gt; 모델마다 연결할 수 있는 외부 모니터 수가 달라서, 제조사 안내가 우선이에요.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;고를 때 체크리스트&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;확인 항목&lt;/th&gt;
+&lt;th&gt;보는 기준&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;영상 출력&lt;/td&gt;
+&lt;td&gt;내 노트북 포트가 영상 출력을 지원하는지 먼저 확인하고, 허브가 그 방식을 지원하는지 보세요&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;HDMI 규격&lt;/td&gt;
+&lt;td&gt;모니터 해상도와 주사율을 낼 수 있는 규격인지 제품 표기를 확인하세요&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;모니터 수&lt;/td&gt;
+&lt;td&gt;허브가 동시에 몇 개의 화면을 지원하는지, 복제나 확장 여부&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;충전 통과&lt;/td&gt;
+&lt;td&gt;노트북을 허브로 충전할 수 있는지, 지원하는 전력이 내 충전기와 맞는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;포트 구성&lt;/td&gt;
+&lt;td&gt;USB-A, SD카드, 랜 포트 등 실제로 쓸 포트가 있는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;케이블&lt;/td&gt;
+&lt;td&gt;허브 본체에 케이블이 붙어 있는지, 길이가 적당한지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;발열&lt;/td&gt;
+&lt;td&gt;장시간 쓸 때 열이 나는 제품이 있어요. 사용 후기보다 제품의 방열 설명을 보세요&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3&gt;충전 전력도 확인하세요&lt;/h3&gt;
+&lt;p&gt;허브가 충전을 통과시켜 줄 때, 허브가 지원하는 전력이 노트북이 필요한 전력보다 낮으면 충전이 느리거나 안 될 수 있어요. 노트북 충전기에 적힌 전력과 허브의 충전 통과 표기를 함께 보세요.&lt;/p&gt;
+&lt;h2&gt;추천 제품 찾기&lt;/h2&gt;
+&lt;p&gt;먼저 노트북 USB-C 포트가 영상 출력을 지원하는지와 모니터의 해상도, 주사율을 정리해 두세요. 쿠팡에서 영상 출력 방식, HDMI 규격, 동시 지원 모니터 수, 충전 통과 전력 표기를 기준으로 비교해 보세요. 현재 가격은 쿠팡에서 확인해 주세요.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://duruguide.com/cards/usbc-hub-monitor-not-working.svg" alt="노트북 USB-C 허브로 모니터가 안 나올 때 확인할 것 체크리스트: 영상 출력, HDMI 규격, 모니터 수, 충전 통과, 포트 구성, 케이블, 발열"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://duruguide.com/posts/usbc-hub-monitor-not-working"&gt;원문 보기&lt;/a&gt;&lt;/p&gt;</description>
+      <category>사무/IT</category>
+      <pubDate>Wed, 09 Dec 2026 05:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>욕실 실리콘 곰팡이, 재시공 순서와 실리콘 고르는 법</title>
       <link>https://duruguide.com/posts/bathroom-silicone-mold</link>
@@ -1452,85 +1520,6 @@
 &lt;p&gt;&lt;a href="https://duruguide.com/posts/dining-pendant-light"&gt;원문 보기&lt;/a&gt;&lt;/p&gt;</description>
       <category>이사·인테리어</category>
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>책장 선반이 휠 때, 선반 두께·하중 표기·벽 고정 보고 고르는 법</title>
-      <link>https://duruguide.com/posts/bookshelf-choose</link>
-      <guid isPermaLink="true">https://duruguide.com/posts/bookshelf-choose</guid>
-      <description>&lt;p&gt;&lt;strong&gt;이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;안 사도 되는 경우&lt;/strong&gt; 선반만 휜 거라면 위아래로 뒤집어 끼우고 무거운 책을 아래 칸으로 옮기는 것만으로 처짐이 줄 수 있어요.&lt;/p&gt;
-&lt;h2&gt;이런 상황이죠&lt;/h2&gt;
-&lt;p&gt;책을 꽉 채운 책장 선반이 가운데가 아래로 휘어 있어요. 처음에는 티가 안 났는데 몇 달 지나니 눈에 보일 만큼 처지고, 책장 전체도 앞으로 살짝 기운 것 같아요. 새 학기나 이사를 앞두고 책장을 바꾸려는데, 겉모습만 보고 고르면 같은 일이 생길까 걱정돼요.&lt;/p&gt;
-&lt;h2&gt;왜 생기나&lt;/h2&gt;
-&lt;p&gt;선반이 휘는 데는 몇 가지 이유가 겹쳐요.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;책은 생각보다 무거워요.&lt;/strong&gt; 특히 전집이나 잡지처럼 종이가 빽빽한 책은 한 칸만 채워도 무게가 꽤 나가요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;선반 폭이 넓을수록 잘 휘어요.&lt;/strong&gt; 같은 두께라도 좌우 길이가 길면 가운데가 처지기 쉬워요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;선반 두께와 재질이 버티는 힘을 정해요.&lt;/strong&gt; 얇은 판재는 오래 무게를 받으면 조금씩 휘어요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;뒤판이 없거나 얇으면 흔들려요.&lt;/strong&gt; 뒤판은 책장이 옆으로 비틀리지 않게 잡아 주는 역할도 해요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;벽에 고정하지 않았어요.&lt;/strong&gt; 위쪽에 무거운 책이 몰리면 앞으로 기울 수 있어요.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;사기 전에 먼저 해볼 것&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;선반을 뒤집어 끼워요.&lt;/strong&gt; 휜 선반을 위아래로 뒤집어 다시 끼우면 처짐이 줄어드는 경우가 있어요. 구멍 위치가 맞는지 먼저 확인하세요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;무거운 책은 아래 칸으로 옮겨요.&lt;/strong&gt; 위가 가벼워지면 책장이 덜 기울고 선반 부담도 고르게 나뉘어요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;넓은 칸 가운데에 받침을 세워요.&lt;/strong&gt; 책을 세워 꽂는 칸막이나 단단한 상자를 가운데에 받치면 휨이 덜해요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;안 읽는 책을 정리해요.&lt;/strong&gt; 무게를 줄이는 게 가장 확실한 방법이에요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;놓을 자리를 재요.&lt;/strong&gt; 바꿀 거라면 폭·높이·깊이와 콘센트, 창문, 문 열림 범위를 같이 확인하세요.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;고를 때 체크리스트&lt;/h2&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;확인할 것&lt;/th&gt;
-&lt;th&gt;보는 기준&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;선반 두께&lt;/td&gt;
-&lt;td&gt;두꺼울수록 덜 휘는 편이에요. 상세 페이지의 두께 표기를 확인하세요&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;칸 하나의 폭&lt;/td&gt;
-&lt;td&gt;폭이 좁을수록 휨이 적어요. 넓은 칸이 많으면 무게를 덜 올리세요&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;칸당 하중 표기&lt;/td&gt;
-&lt;td&gt;표기가 있는지, 어떤 조건의 값인지 확인하세요&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;재질&lt;/td&gt;
-&lt;td&gt;원목, 합판, 파티클보드 등 재질과 마감 표기&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;뒤판&lt;/td&gt;
-&lt;td&gt;뒤판이 있는지, 두께와 고정 방식&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;벽 고정 부품&lt;/td&gt;
-&lt;td&gt;넘어짐 방지 고정 장치가 함께 오는지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;높이와 깊이&lt;/td&gt;
-&lt;td&gt;꽂을 책 크기에 맞는 깊이, 손이 닿는 높이&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;큰 책이나 앨범이 많다면 깊이가 넉넉한 제품을, 문고판이 많다면 칸 높이를 조절할 수 있는 제품을 보세요.&lt;/p&gt;
-&lt;h3&gt;이런 분께는 맞지 않아요&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;벽에 고정할 수 없는 환경에서 키가 큰 책장을 두는 것은 맞지 않아요. 낮은 책장 여러 개가 더 안전해요.&lt;/li&gt;
-&lt;li&gt;책이 아주 많다면 폭이 넓은 한 칸짜리보다 칸이 촘촘한 구조가 더 맞아요.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;넘어짐에 꼭 대비하세요&lt;/h3&gt;
-&lt;p&gt;키가 큰 책장은 함께 오는 고정 장치로 벽에 고정하세요. 아이가 선반을 밟고 올라가면 앞으로 넘어질 수 있어요. 고정하기 전에는 책을 아래 칸부터 채우세요.&lt;/p&gt;
-&lt;h2&gt;추천 제품 찾기&lt;/h2&gt;
-&lt;p&gt;먼저 꽂을 책의 양과 크기, 놓을 자리의 치수, 벽에 고정할 수 있는지를 정하세요. 그다음 쿠팡에서 책장의 선반 두께, 칸 폭, 하중 표기, 뒤판 유무, 벽 고정 부품 구성을 비교해 보세요. 현재 가격은 쿠팡에서 확인해 주세요.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://duruguide.com/cards/bookshelf-choose.svg" alt="책장 선반이 휠 때 체크리스트: 선반 두께, 칸 하나의 폭, 칸당 하중 표기, 재질, 뒤판, 벽 고정 부품, 높이와 깊이"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://duruguide.com/posts/bookshelf-choose"&gt;원문 보기&lt;/a&gt;&lt;/p&gt;</description>
-      <category>이사·인테리어</category>
-      <pubDate>Fri, 04 Dec 2026 05:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
