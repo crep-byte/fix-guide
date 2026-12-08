@@ -6,7 +6,77 @@
     <description>집안 물건이 고장 나거나 불편할 때, 안 사도 되는 경우부터 확인하는 생활 해결법. 직접 해 볼 순서와 사야 할 때 고르는 기준을 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://duruguide.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 05:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>와이파이 안 터지는 방, 증폭기와 메시 와이파이 고르는 기준</title>
+      <link>https://duruguide.com/posts/wifi-dead-zone-mesh</link>
+      <guid isPermaLink="true">https://duruguide.com/posts/wifi-dead-zone-mesh</guid>
+      <description>&lt;p&gt;&lt;strong&gt;이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;안 사도 되는 경우&lt;/strong&gt; 공유기를 집 중앙의 열린 곳에 높이 옮기거나 재부팅, 2.4GHz·5GHz 구분만으로 끊김이 사라진다면 메시 와이파이는 필요 없어요.&lt;/p&gt;
+&lt;h2&gt;이런 상황이죠&lt;/h2&gt;
+&lt;p&gt;거실에서는 잘 되던 와이파이가 안방이나 끝 방에 가면 약해지거나 끊기는 경우가 있어요. 화상 회의나 영상 시청 중에 멈추면 답답하죠. 이럴 때 증폭기나 메시 와이파이를 떠올리지만, 무엇을 사야 할지 정하기 전에 먼저 원인을 짚어 볼 필요가 있어요.&lt;/p&gt;
+&lt;h2&gt;왜 생기나&lt;/h2&gt;
+&lt;p&gt;와이파이 신호는 거리가 멀어질수록, 벽과 문, 가구를 지날수록 약해져요. 콘크리트 벽이나 철제 문, 엘리베이터 근처처럼 신호를 막는 곳이 특히 그래요. 같은 주파수를 쓰는 이웃집 공유기가 많으면 신호끼리 겹쳐 느려지기도 해요. 또 공유기가 오래됐거나 오래 켜 둬서 불안정해진 경우도 있어요. 모든 문제가 장비를 더 산다고 해결되지는 않아요.&lt;/p&gt;
+&lt;h2&gt;사기 전에 먼저 해볼 것&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;공유기 위치를 바꿔요.&lt;/strong&gt; 집 한쪽 구석이나 TV장 안쪽, 바닥에 두지 말고 집 중앙 쪽의 열린 곳에 높이 두세요. 사용하는 방과 가까워지는 것만으로도 나아지는 경우가 있어요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;공유기를 재부팅해요.&lt;/strong&gt; 전원을 뽑았다가 다시 꽂아 보세요. 오래 켜 둔 장비는 이것만으로 좋아지기도 해요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;펌웨어를 확인해요.&lt;/strong&gt; 통신사나 제조사 안내에 따라 최신 상태인지 확인하세요. 통신사 임대 장비는 임의로 바꾸지 말고 안내를 확인하세요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2.4GHz와 5GHz를 구분해 써요.&lt;/strong&gt; 2.4GHz는 벽을 비교적 잘 통과하지만 느리고 혼잡한 편이에요. 5GHz는 빠르지만 벽에 약해요. 멀리 있는 방은 2.4GHz가, 가까운 곳은 5GHz가 맞을 수 있어요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;채널이 혼잡한지 확인해요.&lt;/strong&gt; 공유기 설정이나 앱에서 채널을 자동 또는 다른 채널로 바꿔 볼 수 있어요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;잘 안 되는 기기를 확인해요.&lt;/strong&gt; 특정 기기만 문제라면 그 기기의 문제일 수 있어요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;통신사에 문의해요.&lt;/strong&gt; 회선 문제일 수도 있어요.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;고를 때 체크리스트&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;확인 항목&lt;/th&gt;
+&lt;th&gt;보는 기준&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;방식&lt;/td&gt;
+&lt;td&gt;증폭기(익스텐더), 메시 와이파이, 유선 연결 AP 중 어느 방식인지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;지원 규격&lt;/td&gt;
+&lt;td&gt;현재 공유기와 기기가 지원하는 와이파이 규격에 맞는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;주파수&lt;/td&gt;
+&lt;td&gt;2.4GHz만 지원하는지, 5GHz도 지원하는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;공유기 호환&lt;/td&gt;
+&lt;td&gt;통신사 공유기와 연결 가능하다고 안내된 제품인지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;설치 난이도&lt;/td&gt;
+&lt;td&gt;앱으로 설정하는지, 버튼 연결이 되는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;유선 포트&lt;/td&gt;
+&lt;td&gt;랜선으로 연결할 수 있는 포트가 있는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;설치 위치&lt;/td&gt;
+&lt;td&gt;신호가 약해지기 전, 중간 지점에 둘 수 있는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3&gt;방식별로 이렇게 달라요&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;증폭기&lt;/strong&gt;는 기존 신호를 받아 다시 보내는 장비예요. 구조가 단순한 편이지만, 받은 신호를 다시 보내는 과정에서 속도가 줄 수 있어요. 신호가 너무 약한 곳에 두면 도움이 안 되니 공유기 신호가 아직 괜찮은 곳에 두세요.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;메시 와이파이&lt;/strong&gt;는 여러 장비가 하나의 네트워크처럼 이어져 집 전체를 덮어요. 방이 많거나 넓은 집에 맞는 경우가 많아요.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;유선 AP&lt;/strong&gt;는 랜선으로 연결한 장비를 방에 두는 방식이에요. 랜선을 깔 수 있는 집이면 안정적인 편이에요. 어떤 방식이 맞는지는 집 구조에 따라 달라요.&lt;/p&gt;
+&lt;h2&gt;추천 제품 찾기&lt;/h2&gt;
+&lt;p&gt;먼저 신호가 약한 방이 어디인지, 공유기가 통신사 장비인지, 랜선을 깔 수 있는지 정리해 두세요. 쿠팡에서 방식, 지원 규격, 공유기 호환 여부, 유선 포트 표기를 기준으로 비교해 보세요. 현재 가격은 쿠팡에서 확인해 주세요.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://duruguide.com/cards/wifi-dead-zone-mesh.svg" alt="와이파이 안 터지는 방 체크리스트: 방식, 지원 규격, 주파수, 공유기 호환, 설치 난이도, 유선 포트, 설치 위치"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://duruguide.com/posts/wifi-dead-zone-mesh"&gt;원문 보기&lt;/a&gt;&lt;/p&gt;</description>
+      <category>사무/IT</category>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>석고보드 벽에 선반 달기, 앵커 종류와 고르는 법</title>
       <link>https://duruguide.com/posts/drywall-anchor-shelf</link>
@@ -1454,80 +1524,6 @@
 &lt;p&gt;&lt;a href="https://duruguide.com/posts/window-blinds-choose"&gt;원문 보기&lt;/a&gt;&lt;/p&gt;</description>
       <category>이사·인테리어</category>
       <pubDate>Thu, 03 Dec 2026 17:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>집에서 고기 구울 때 연기·기름 튐, 전기그릴 형태와 세척 쉬운 구조 고르는 법</title>
-      <link>https://duruguide.com/posts/electric-grill</link>
-      <guid isPermaLink="true">https://duruguide.com/posts/electric-grill</guid>
-      <description>&lt;p&gt;&lt;strong&gt;이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;안 사도 되는 경우&lt;/strong&gt; 한 해에 몇 번 굽는 정도라면 프라이팬에 기름 튐 방지망을 덮고 기름을 닦아 가며 굽는 것으로도 충분해요.&lt;/p&gt;
-&lt;h2&gt;이런 상황이죠&lt;/h2&gt;
-&lt;p&gt;연말에 가족이 모이면 집에서 고기를 구워 먹고 싶어져요. 그런데 프라이팬에 삼겹살을 올리면 기름이 사방으로 튀고, 연기와 냄새가 거실 커튼까지 배어 며칠을 가요. 전기그릴을 사면 나을까 싶어 찾아보면 넓적한 판형, 기름이 빠지는 형, 뚜껑이 있는 형처럼 종류가 많아요.&lt;/p&gt;
-&lt;h2&gt;왜 생기나&lt;/h2&gt;
-&lt;p&gt;연기는 고기에서 나온 기름이 뜨거운 판 위에 고여 타면서 생겨요. 기름이 튀는 것은 고기와 채소의 물기가 뜨거운 기름을 만나 터지기 때문이에요. 그러니 기름이 판 위에 오래 머물지 않고 빠져나가게 하고, 온도를 너무 높이지 않는 것이 요령이에요. 전기그릴은 이 기름을 아래로 흘려보내는 구조를 가진 것이 많지만, 어떤 제품도 연기와 냄새를 아예 없애 주지는 못해요.&lt;/p&gt;
-&lt;h2&gt;사기 전에 먼저 해볼 것&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;기름을 닦아 가며 구워요.&lt;/strong&gt; 팬에 고인 기름을 키친타월로 자주 닦아 내면 연기와 튐이 줄어요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;기름 튐 방지망을 써요.&lt;/strong&gt; 팬 위에 덮는 망이나 뚜껑만 있어도 주변이 덜 더러워져요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;물기를 닦고 올려요.&lt;/strong&gt; 고기와 채소 겉의 물기를 닦아 내면 덜 튀어요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;불을 조금 낮춰요.&lt;/strong&gt; 센 불에 기름이 타면 연기가 많아져요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;환기를 먼저 해요.&lt;/strong&gt; 굽기 전부터 후드를 켜고 맞은편 창을 열어 두세요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;가진 가전을 써요.&lt;/strong&gt; 에어프라이어나 오븐이 있다면 기름이 덜 튀어요.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;한 해에 몇 번 굽는 정도라면 팬과 튐 방지망으로도 충분해요.&lt;/p&gt;
-&lt;h2&gt;고를 때 체크리스트&lt;/h2&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;확인 항목&lt;/th&gt;
-&lt;th&gt;보는 기준&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;형태&lt;/td&gt;
-&lt;td&gt;평평한 판형, 기름이 흘러내리게 기울거나 홈이 난 형, 뚜껑이 있는 형&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;판 분리&lt;/td&gt;
-&lt;td&gt;굽는 판을 떼어 물로 씻을 수 있는지, 식기세척기 사용 표기가 있는지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;기름받이&lt;/td&gt;
-&lt;td&gt;기름이 모이는 통의 위치와 크기, 빼서 비우기 쉬운지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;크기&lt;/td&gt;
-&lt;td&gt;함께 먹는 인원에 맞는 판 넓이와 보관할 자리&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;온도 조절&lt;/td&gt;
-&lt;td&gt;단계 조절이 되는지, 보온에 가까운 낮은 단계가 있는지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;소비전력&lt;/td&gt;
-&lt;td&gt;표기된 소비전력과 우리 집 콘센트 사정&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;전원선&lt;/td&gt;
-&lt;td&gt;선 길이가 식탁까지 닿는지, 본체에서 분리되는지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;전기그릴은 굽는 시간보다 씻는 시간이 길어지면 안 꺼내게 돼요. 그래서 판이 분리되는지와 기름받이를 비우기 쉬운지를 가장 먼저 보세요. 여럿이 먹는다면 판이 넓어야 고기가 식기 전에 다음 판을 올릴 수 있어요.&lt;/p&gt;
-&lt;h3&gt;이런 분께는 맞지 않아요&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;연기와 냄새가 전혀 없기를 기대하는 분께는 맞지 않아요. 줄어들 뿐 사라지지는 않아요.&lt;/li&gt;
-&lt;li&gt;숯불에 구운 맛을 원하는 분, 그릴을 넣어 둘 자리가 없는 좁은 주방에도 맞지 않아요.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;쓸 때 주의하세요&lt;/h3&gt;
-&lt;p&gt;전기그릴은 전기를 많이 쓰는 가전이에요. 멀티탭에 전기밥솥이나 전자레인지와 함께 꽂지 말고 벽 콘센트에 따로 꽂으세요. 전원선이 식탁 아래로 늘어져 발에 걸리지 않게 하고, 아이 손이 닿지 않게 해 주세요. 열선이 든 본체는 물에 담그지 말고, 판이 다 식은 뒤에 떼어 씻으세요. 코팅된 판에는 금속 집게 대신 나무나 실리콘 도구를 쓰세요. 커튼이나 종이처럼 불이 붙기 쉬운 것과는 거리를 두세요.&lt;/p&gt;
-&lt;h2&gt;추천 제품 찾기&lt;/h2&gt;
-&lt;p&gt;먼저 몇 명이 먹는지와 그릴을 넣어 둘 자리를 정하세요. 그다음 쿠팡에서 형태, 판 분리와 세척 방법, 기름받이 구조, 판 넓이, 온도 조절 단계, 소비전력을 비교해 보세요. 현재 가격은 쿠팡에서 확인해 주세요.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://duruguide.com/cards/electric-grill.svg" alt="집에서 고기 구울 때 연기·기름 튐 체크리스트: 형태, 판 분리, 기름받이, 크기, 온도 조절, 소비전력, 전원선"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://duruguide.com/posts/electric-grill"&gt;원문 보기&lt;/a&gt;&lt;/p&gt;</description>
-      <category>주방</category>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
