@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2039" viewBox="0 0 1080 2039" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="2033" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">문턱에 걸려 넘어질 때</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">적용 높이</text>
+<text x="134" y="371" font-size="39" fill="#333333">잰 문턱 높이에 맞는 제품인지 확인합니다. 높이</text>
+<text x="134" y="423" font-size="39" fill="#333333">범위가 제품마다 다릅니다.</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">경사의 완만함</text>
+<text x="134" y="593" font-size="39" fill="#333333">같은 높이라면 경사면이 길수록 완만해서 오르기</text>
+<text x="134" y="645" font-size="39" fill="#333333">쉽습니다. 다만 공간이 더 필요합니다.</text>
+<rect x="64" y="675" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="715" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="763" font-size="48" font-weight="700" fill="#111111">폭과 길이</text>
+<text x="134" y="815" font-size="39" fill="#333333">문 폭에 맞는지, 보행기와 휠체어 바퀴 폭이 올라설</text>
+<text x="134" y="867" font-size="39" fill="#333333">수 있는지 봅니다.</text>
+<rect x="64" y="897" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="937" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="985" font-size="48" font-weight="700" fill="#111111">표면 미끄럼 방지</text>
+<text x="134" y="1037" font-size="39" fill="#333333">윗면에 미끄럼 방지 처리가 되어 있는지, 젖었을</text>
+<text x="134" y="1089" font-size="39" fill="#333333">때도 미끄럽지 않은지 확인합니다.</text>
+<rect x="64" y="1119" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1159" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1207" font-size="48" font-weight="700" fill="#111111">고정 방법</text>
+<text x="134" y="1259" font-size="39" fill="#333333">양면 테이프로 붙이는 형태인지, 무게로 눌러 두는</text>
+<text x="134" y="1311" font-size="39" fill="#333333">형태인지, 나사로 고정하는지 확인합니다. 밀리면</text>
+<text x="134" y="1363" font-size="39" fill="#333333">오히려 위험합니다.</text>
+<rect x="64" y="1393" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1433" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1481" font-size="48" font-weight="700" fill="#111111">실내용과 실외용</text>
+<text x="134" y="1533" font-size="39" fill="#333333">비나 습기에 노출되는 곳이라면 야외 사용 가능</text>
+<text x="134" y="1585" font-size="39" fill="#333333">표기가 있는 제품을 고릅니다.</text>
+<rect x="64" y="1615" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1655" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1703" font-size="48" font-weight="700" fill="#111111">재질</text>
+<text x="134" y="1755" font-size="39" fill="#333333">고무, 플라스틱, 알루미늄 등 재질마다 무게와</text>
+<text x="134" y="1807" font-size="39" fill="#333333">내구성이 다릅니다.</text>
+<text x="134" y="1889" font-size="30" fill="#3D3D3D">외 2가지는 본문 표에서</text>
+<rect x="64" y="1929" width="952" height="2" fill="#111111"/>
+<text x="64" y="1985" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1985" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
