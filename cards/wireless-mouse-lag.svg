@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1831" viewBox="0 0 1080 1831" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1825" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">무선 마우스 끊김과 버벅임 원인</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">연결 방식</text>
+<text x="134" y="371" font-size="39" fill="#333333">2.4GHz 수신기 방식, 블루투스, 또는 둘 다</text>
+<text x="134" y="423" font-size="39" fill="#333333">지원하는지</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">전원</text>
+<text x="134" y="593" font-size="39" fill="#333333">건전지식인지 충전식인지, 배터리 사용 시간 안내</text>
+<rect x="64" y="623" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="663" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="711" font-size="48" font-weight="700" fill="#111111">센서</text>
+<text x="134" y="763" font-size="39" fill="#333333">해상도(DPI) 조절 가능 여부와 단계. 높다고 꼭</text>
+<text x="134" y="815" font-size="39" fill="#333333">좋은 것은 아니에요</text>
+<rect x="64" y="845" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="885" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="933" font-size="48" font-weight="700" fill="#111111">지원 기기</text>
+<text x="134" y="985" font-size="39" fill="#333333">내 컴퓨터 운영체제와 포트(USB-A, USB-C)에</text>
+<text x="134" y="1037" font-size="39" fill="#333333">맞는지</text>
+<rect x="64" y="1067" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1107" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1155" font-size="48" font-weight="700" fill="#111111">크기와 형태</text>
+<text x="134" y="1207" font-size="39" fill="#333333">손 크기에 맞는지, 오른손용인지 양손용인지</text>
+<rect x="64" y="1237" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1277" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1325" font-size="48" font-weight="700" fill="#111111">소음</text>
+<text x="134" y="1377" font-size="39" fill="#333333">클릭음이 조용한 제품인지. 사무실에서 쓰면 신경</text>
+<text x="134" y="1429" font-size="39" fill="#333333">쓰이는 부분이에요</text>
+<rect x="64" y="1459" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1499" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1547" font-size="48" font-weight="700" fill="#111111">절전 방식</text>
+<text x="134" y="1599" font-size="39" fill="#333333">일정 시간 안 쓰면 잠드는지, 깨어나는 방법이</text>
+<text x="134" y="1651" font-size="39" fill="#333333">어떤지</text>
+<rect x="64" y="1721" width="952" height="2" fill="#111111"/>
+<text x="64" y="1777" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1777" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>

@@ -6,7 +6,76 @@
     <description>집안 물건이 고장 나거나 불편할 때, 안 사도 되는 경우부터 확인하는 생활 해결법. 직접 해 볼 순서와 사야 할 때 고르는 기준을 정리합니다.</description>
     <language>ko</language>
     <atom:link href="https://duruguide.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 17:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:00:00 +0900</lastBuildDate>
+    <item>
+      <title>무선 마우스 끊김과 버벅임 원인, 마우스 고를 때 볼 것</title>
+      <link>https://duruguide.com/posts/wireless-mouse-lag</link>
+      <guid isPermaLink="true">https://duruguide.com/posts/wireless-mouse-lag</guid>
+      <description>&lt;p&gt;&lt;strong&gt;이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;안 사도 되는 경우&lt;/strong&gt; 배터리를 바꾸거나 수신기를 마우스와 가까운 포트로 옮겨서 끊김이 사라지면 새 마우스는 필요 없어요.&lt;/p&gt;
+&lt;h2&gt;이런 상황이죠&lt;/h2&gt;
+&lt;p&gt;잘 쓰던 무선 마우스가 갑자기 끊기거나, 커서가 뚝뚝 끊겨 움직이거나, 클릭이 한 박자 늦는 경우가 있어요. 업무 중에 이러면 흐름이 끊겨 짜증이 나요. 마우스를 새로 사기 전에 확인해 볼 만한 원인이 꽤 있어요.&lt;/p&gt;
+&lt;h2&gt;왜 생기나&lt;/h2&gt;
+&lt;p&gt;무선 마우스가 버벅이는 가장 흔한 이유는 배터리가 약해진 경우예요. 전력이 부족하면 신호가 불안정해져요. 다음으로 무선 신호 간섭이 있어요. 2.4GHz 수신기를 쓰는 마우스는 와이파이나 다른 무선 기기, USB 3.0 포트 주변의 전파와 겹칠 수 있어요. 수신기와 마우스 사이에 물건이 있거나 거리가 멀어도 끊겨요. 또 마우스를 쓰는 바닥면이 유리나 거울처럼 반짝이면 센서가 위치를 잘 읽지 못해요. 블루투스 연결은 절전 설정 때문에 잠깐 끊기기도 해요.&lt;/p&gt;
+&lt;h2&gt;사기 전에 먼저 해볼 것&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;배터리를 새것으로 바꾸거나 충전해요.&lt;/strong&gt; 가장 쉽고 먼저 해 볼 방법이에요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;수신기를 가까운 곳에 꽂아요.&lt;/strong&gt; 책상 아래 본체 뒤쪽보다 마우스와 가까운 앞쪽 포트가 나을 수 있어요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;USB 연장 케이블이나 허브로 수신기를 떨어뜨려요.&lt;/strong&gt; USB 3.0 포트 주변에서 나오는 전파가 2.4GHz 신호를 방해할 수 있다고 알려져 있어요. 연장선으로 수신기를 포트에서 조금 떼어 두면 나아지는 경우가 있어요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;다른 포트에 꽂아 봐요.&lt;/strong&gt; USB 2.0 포트가 있다면 그쪽에 꽂아 보세요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;바닥면을 바꿔 봐요.&lt;/strong&gt; 마우스패드를 쓰거나, 유리와 반짝이는 책상은 피하세요. 센서 렌즈의 먼지도 닦아 주세요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;절전 설정을 확인해요.&lt;/strong&gt; 컴퓨터의 USB 절전 옵션이나 블루투스 절전 때문에 끊기는 경우가 있어요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;다시 연결해요.&lt;/strong&gt; 블루투스는 기기 등록을 지우고 다시 페어링해 보세요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;다른 컴퓨터에 꽂아 봐요.&lt;/strong&gt; 마우스 자체 문제인지 컴퓨터 문제인지 구분할 수 있어요.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;고를 때 체크리스트&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;확인 항목&lt;/th&gt;
+&lt;th&gt;보는 기준&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;연결 방식&lt;/td&gt;
+&lt;td&gt;2.4GHz 수신기 방식, 블루투스, 또는 둘 다 지원하는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;전원&lt;/td&gt;
+&lt;td&gt;건전지식인지 충전식인지, 배터리 사용 시간 안내&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;센서&lt;/td&gt;
+&lt;td&gt;해상도(DPI) 조절 가능 여부와 단계. 높다고 꼭 좋은 것은 아니에요&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;지원 기기&lt;/td&gt;
+&lt;td&gt;내 컴퓨터 운영체제와 포트(USB-A, USB-C)에 맞는지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;크기와 형태&lt;/td&gt;
+&lt;td&gt;손 크기에 맞는지, 오른손용인지 양손용인지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;소음&lt;/td&gt;
+&lt;td&gt;클릭음이 조용한 제품인지. 사무실에서 쓰면 신경 쓰이는 부분이에요&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;절전 방식&lt;/td&gt;
+&lt;td&gt;일정 시간 안 쓰면 잠드는지, 깨어나는 방법이 어떤지&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3&gt;두 방식은 이렇게 달라요&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;2.4GHz 수신기 방식&lt;/strong&gt;은 USB 포트를 하나 쓰지만 연결이 빠르고 안정적인 경우가 많다고 안내돼요. &lt;strong&gt;블루투스 방식&lt;/strong&gt;은 수신기가 필요 없어 포트를 아낄 수 있고, 노트북과 태블릿을 오가며 쓰기 좋아요. 반응이 다소 느리게 느껴질 수 있어요. 어떤 방식이 맞는지는 쓰는 환경에 따라 달라요.&lt;/p&gt;
+&lt;h2&gt;추천 제품 찾기&lt;/h2&gt;
+&lt;p&gt;먼저 내가 쓰는 컴퓨터가 어떤 포트를 가졌는지, 한 대에서만 쓸지 여러 기기를 오갈지 정해 두세요. 쿠팡에서 연결 방식, 전원 방식, 지원 기기, 센서 DPI 표기를 기준으로 비교해 보세요. 현재 가격은 쿠팡에서 확인해 주세요.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://duruguide.com/cards/wireless-mouse-lag.svg" alt="무선 마우스 끊김과 버벅임 원인 체크리스트: 연결 방식, 전원, 센서, 지원 기기, 크기와 형태, 소음, 절전 방식"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://duruguide.com/posts/wireless-mouse-lag"&gt;원문 보기&lt;/a&gt;&lt;/p&gt;</description>
+      <category>사무/IT</category>
+      <pubDate>Wed, 09 Dec 2026 21:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>앞유리 김서림과 유막 때문에 앞이 뿌옇다면, 유막제거제 고르는 법</title>
       <link>https://duruguide.com/posts/windshield-fog-oil-film</link>
@@ -1441,83 +1510,6 @@
 &lt;p&gt;&lt;a href="https://duruguide.com/posts/padding-wash-detergent"&gt;원문 보기&lt;/a&gt;&lt;/p&gt;</description>
       <category>욕실</category>
       <pubDate>Sat, 05 Dec 2026 05:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>학생 책상 고르는 법, 높이 조절·상판 크기·수납 확인</title>
-      <link>https://duruguide.com/posts/student-desk</link>
-      <guid isPermaLink="true">https://duruguide.com/posts/student-desk</guid>
-      <description>&lt;p&gt;&lt;strong&gt;이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;안 사도 되는 경우&lt;/strong&gt; 의자 높이를 맞추고 발 받침을 두거나 책상 위를 비우는 것만으로 지금 책상이 편해질 수 있어요.&lt;/p&gt;
-&lt;h2&gt;이런 상황이죠&lt;/h2&gt;
-&lt;p&gt;새 학기를 앞두고 아이 책상을 바꿔 주려고 해요. 지금 책상은 아이 키에 비해 낮아 보이고, 교과서와 노트북을 같이 펴면 자리가 모자라요. 높이 조절 책상, 책장 붙은 책상, 넓은 일자 책상까지 종류가 많아서 몇 년 쓸 걸 생각하면 무엇을 봐야 할지 고민돼요.&lt;/p&gt;
-&lt;h2&gt;왜 생기나&lt;/h2&gt;
-&lt;p&gt;책상이 불편해지는 데는 몇 가지 이유가 있어요.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;아이 키는 자라는데 책상은 그대로예요.&lt;/strong&gt; 처음엔 맞던 높이가 한두 해 지나면 낮아져요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;의자와 짝이 맞지 않아요.&lt;/strong&gt; 책상 높이만 보고 의자를 따로 사면 팔꿈치 높이가 어긋나요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;공부 방식이 바뀌어요.&lt;/strong&gt; 학년이 오르면 책과 노트, 태블릿이나 노트북을 함께 펴야 해서 상판이 좁아져요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;수납이 부족해요.&lt;/strong&gt; 꺼낼 곳이 없으면 책상 위에 물건이 쌓여 실제로 쓸 수 있는 면이 줄어요.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;사기 전에 먼저 해볼 것&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;의자 높이부터 맞춰요.&lt;/strong&gt; 아이가 의자에 앉아 발바닥이 바닥에 닿고, 팔을 책상 위에 올렸을 때 어깨가 들리지 않는지 봐요. 발이 뜨면 발 받침을 두는 것만으로도 편해질 수 있어요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;책상 위를 비워요.&lt;/strong&gt; 자주 안 쓰는 물건을 서랍이나 책장으로 옮기면 상판이 생각보다 넓어져요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;모니터나 책 위치를 바꿔요.&lt;/strong&gt; 화면을 조금 멀리, 눈높이 가까이 올리면 고개를 덜 숙이게 돼요.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;방 치수를 재요.&lt;/strong&gt; 바꿀 거라면 놓을 자리의 폭과 깊이, 콘센트와 창문 위치를 확인하세요.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;고를 때 체크리스트&lt;/h2&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;확인할 것&lt;/th&gt;
-&lt;th&gt;보는 기준&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;높이 조절&lt;/td&gt;
-&lt;td&gt;조절 범위와 방식(단계식, 손잡이 돌림식, 전동식)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;상판 크기&lt;/td&gt;
-&lt;td&gt;책과 노트북을 함께 펼 수 있는 폭과 깊이&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;상판 각도&lt;/td&gt;
-&lt;td&gt;기울일 수 있는지, 물건이 미끄러지지 않게 턱이 있는지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;수납&lt;/td&gt;
-&lt;td&gt;서랍, 위쪽 책장, 옆 선반 가운데 무엇이 필요한지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;흔들림&lt;/td&gt;
-&lt;td&gt;다리 구조와 가로 보강대가 있는지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;모서리 마감&lt;/td&gt;
-&lt;td&gt;둥글게 처리되었는지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;조립과 이동&lt;/td&gt;
-&lt;td&gt;조립 난이도, 나중에 방을 옮길 때 분해가 쉬운지&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;오래 쓸 생각이라면 높이 조절 범위가 넓은 제품을, 이미 키가 다 컸다면 높이보다 상판 크기와 수납을 먼저 보세요. 책상을 바꿀 때 의자도 높이 조절이 되는지 함께 확인하면 둘을 맞추기 쉬워요.&lt;/p&gt;
-&lt;h3&gt;이런 분께는 맞지 않아요&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;방이 좁다면 위쪽 책장이 붙은 큰 책상은 답답하고 조명을 가릴 수 있어 맞지 않아요.&lt;/li&gt;
-&lt;li&gt;몇 년 안에 이사나 방 바꾸기 계획이 있다면 크고 무거운 일체형은 옮기기 힘들어요.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;조립과 사용 중 주의하세요&lt;/h3&gt;
-&lt;p&gt;높이 조절 부분에 손가락이 끼지 않게 아이 혼자 조절하지 않도록 해 주세요. 위쪽에 책장이 달린 책상은 무거운 책을 아래에 두고, 설명서에 벽 고정 안내가 있으면 따르세요.&lt;/p&gt;
-&lt;h2&gt;추천 제품 찾기&lt;/h2&gt;
-&lt;p&gt;먼저 아이의 키와 지금 쓰는 의자 높이, 놓을 자리의 치수, 필요한 수납을 정하세요. 그다음 쿠팡에서 학생 책상의 높이 조절 범위, 상판 크기, 각도 조절 여부, 수납 구성, 보강 구조를 비교해 보세요. 현재 가격은 쿠팡에서 확인해 주세요.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://duruguide.com/cards/student-desk.svg" alt="학생 책상 고르는 법 체크리스트: 높이 조절, 상판 크기, 상판 각도, 수납, 흔들림, 모서리 마감, 조립과 이동"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://duruguide.com/posts/student-desk"&gt;원문 보기&lt;/a&gt;&lt;/p&gt;</description>
-      <category>사무/IT</category>
-      <pubDate>Fri, 04 Dec 2026 21:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
