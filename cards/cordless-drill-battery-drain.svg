@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2005" viewBox="0 0 1080 2005" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1999" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">충전드릴 배터리가 금방 닳을 때 점검할</text>
+<text x="64" y="260" font-size="52" font-weight="700" fill="#111111">것과 교체 배터리 고르는 법</text>
+<rect x="64" y="296" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="341" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="389" font-size="48" font-weight="700" fill="#111111">같은 플랫폼인지</text>
+<text x="134" y="441" font-size="39" fill="#333333">공구 제조사마다 배터리 규격이 다릅니다. 공구에</text>
+<text x="134" y="493" font-size="39" fill="#333333">적힌 모델 표기와 호환 범위를 확인합니다.</text>
+<rect x="64" y="523" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="563" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="611" font-size="48" font-weight="700" fill="#111111">전압</text>
+<text x="134" y="663" font-size="39" fill="#333333">공구에 표기된 전압과 같아야 합니다. 다르면</text>
+<text x="134" y="715" font-size="39" fill="#333333">작동하지 않거나 고장 날 수 있습니다.</text>
+<rect x="64" y="745" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="785" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="833" font-size="48" font-weight="700" fill="#111111">용량 표기</text>
+<text x="134" y="885" font-size="39" fill="#333333">용량이 클수록 오래 쓰지만 무게도 늘어납니다.</text>
+<text x="134" y="937" font-size="39" fill="#333333">손에 오래 들고 쓰는지도 생각합니다.</text>
+<rect x="64" y="967" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1007" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1055" font-size="48" font-weight="700" fill="#111111">접점 모양</text>
+<text x="134" y="1107" font-size="39" fill="#333333">공구에 물리는 커넥터와 단자 모양이 맞는지</text>
+<text x="134" y="1159" font-size="39" fill="#333333">확인합니다.</text>
+<rect x="64" y="1189" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1229" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1277" font-size="48" font-weight="700" fill="#111111">순정과 호환 제품</text>
+<text x="134" y="1329" font-size="39" fill="#333333">호환 제품은 구성이 다양하고 품질 차이가 있을 수</text>
+<text x="134" y="1381" font-size="39" fill="#333333">있습니다. 안전 인증 표기와 보호 회로 설명을</text>
+<text x="134" y="1433" font-size="39" fill="#333333">확인하세요.</text>
+<rect x="64" y="1463" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1503" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1551" font-size="48" font-weight="700" fill="#111111">충전기 포함 여부</text>
+<text x="134" y="1603" font-size="39" fill="#333333">배터리만 파는지, 충전기까지 들어 있는지</text>
+<text x="134" y="1655" font-size="39" fill="#333333">확인합니다.</text>
+<rect x="64" y="1685" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1725" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1773" font-size="48" font-weight="700" fill="#111111">보증과 반품 조건</text>
+<text x="134" y="1825" font-size="39" fill="#333333">호환성 문제가 있을 때 교환이 가능한지 봅니다.</text>
+<rect x="64" y="1895" width="952" height="2" fill="#111111"/>
+<text x="64" y="1951" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1951" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
