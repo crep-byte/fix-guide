@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1935" viewBox="0 0 1080 1935" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1929" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">에어프라이어 용량·형태 고르는 법</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">형태</text>
+<text x="134" y="371" font-size="39" fill="#333333">바스켓형은 흔들어 섞기 쉽고 씻을 것이 적어요.</text>
+<text x="134" y="423" font-size="39" fill="#333333">오븐형은 여러 단으로 펼칠 수 있고 안이 잘</text>
+<text x="134" y="475" font-size="39" fill="#333333">보이지만 자리를 더 차지해요</text>
+<rect x="64" y="505" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="545" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="593" font-size="48" font-weight="700" fill="#111111">용량과 바닥 넓이</text>
+<text x="134" y="645" font-size="39" fill="#333333">리터 표기와 함께 바스켓 안쪽 치수를 확인. 자주</text>
+<text x="134" y="697" font-size="39" fill="#333333">하는 음식이 겹치지 않고 들어가는지</text>
+<rect x="64" y="727" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="767" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="815" font-size="48" font-weight="700" fill="#111111">겉 크기</text>
+<text x="134" y="867" font-size="39" fill="#333333">놓을 자리에 뒤쪽·위쪽 여유까지 두고 들어가는지</text>
+<rect x="64" y="897" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="937" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="985" font-size="48" font-weight="700" fill="#111111">소비전력</text>
+<text x="134" y="1037" font-size="39" fill="#333333">제품 표기를 확인하고, 같은 멀티탭에 다른</text>
+<text x="134" y="1089" font-size="39" fill="#333333">열기구를 함께 쓰지 않도록</text>
+<rect x="64" y="1119" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1159" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1207" font-size="48" font-weight="700" fill="#111111">내부 재질</text>
+<text x="134" y="1259" font-size="39" fill="#333333">코팅인지 스테인리스인지. 코팅은 닦기 쉽지만</text>
+<text x="134" y="1311" font-size="39" fill="#333333">긁힘에 약해요</text>
+<rect x="64" y="1341" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1381" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1429" font-size="48" font-weight="700" fill="#111111">세척</text>
+<text x="134" y="1481" font-size="39" fill="#333333">바스켓과 받침이 분리되는지, 식기세척기 사용</text>
+<text x="134" y="1533" font-size="39" fill="#333333">가능 표기가 있는지</text>
+<rect x="64" y="1563" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1603" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1651" font-size="48" font-weight="700" fill="#111111">조작</text>
+<text x="134" y="1703" font-size="39" fill="#333333">다이얼인지 버튼인지, 조리 중 안을 볼 수 있는</text>
+<text x="134" y="1755" font-size="39" fill="#333333">창이 있는지</text>
+<rect x="64" y="1825" width="952" height="2" fill="#111111"/>
+<text x="64" y="1881" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1881" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
