@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2005" viewBox="0 0 1080 2005" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1999" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">무선 이어폰 끊김·한쪽 안 들림 해결과</text>
+<text x="64" y="260" font-size="52" font-weight="700" fill="#111111">고를 때 볼 것</text>
+<rect x="64" y="296" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="341" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="389" font-size="48" font-weight="700" fill="#111111">착용 형태</text>
+<text x="134" y="441" font-size="39" fill="#333333">귓속에 넣는 형태는 차음이 좋고, 걸치는 형태는</text>
+<text x="134" y="493" font-size="39" fill="#333333">답답함이 덜해요.</text>
+<rect x="64" y="523" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="563" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="611" font-size="48" font-weight="700" fill="#111111">이어팁 크기</text>
+<text x="134" y="663" font-size="39" fill="#333333">여러 크기가 들어 있는지 봐요. 크기가 안 맞으면</text>
+<text x="134" y="715" font-size="39" fill="#333333">저음이 빠지고 잘 빠져요.</text>
+<rect x="64" y="745" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="785" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="833" font-size="48" font-weight="700" fill="#111111">소음 차단 기능</text>
+<text x="134" y="885" font-size="39" fill="#333333">주변 소리를 줄이는 기능과 주변 소리 듣기 기능이</text>
+<text x="134" y="937" font-size="39" fill="#333333">있는지 확인해요.</text>
+<rect x="64" y="967" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1007" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1055" font-size="48" font-weight="700" fill="#111111">통화 마이크</text>
+<text x="134" y="1107" font-size="39" fill="#333333">통화가 많다면 마이크 개수와 통화 소음 억제</text>
+<text x="134" y="1159" font-size="39" fill="#333333">표기를 봐요.</text>
+<rect x="64" y="1189" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1229" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1277" font-size="48" font-weight="700" fill="#111111">동시 연결</text>
+<text x="134" y="1329" font-size="39" fill="#333333">두 기기에 함께 연결하는 기능이 필요한지 정해요.</text>
+<rect x="64" y="1359" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1399" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1447" font-size="48" font-weight="700" fill="#111111">지원 코덱</text>
+<text x="134" y="1499" font-size="39" fill="#333333">내 휴대폰이 지원하는 코덱과 맞아야 표기된</text>
+<text x="134" y="1551" font-size="39" fill="#333333">음질이 나와요.</text>
+<rect x="64" y="1581" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1621" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1669" font-size="48" font-weight="700" fill="#111111">사용 시간</text>
+<text x="134" y="1721" font-size="39" fill="#333333">이어폰만의 재생 시간과 케이스 포함 시간이 따로</text>
+<text x="134" y="1773" font-size="39" fill="#333333">적혀 있어요.</text>
+<text x="134" y="1855" font-size="30" fill="#3D3D3D">외 2가지는 본문 표에서</text>
+<rect x="64" y="1895" width="952" height="2" fill="#111111"/>
+<text x="64" y="1951" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1951" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
