@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2039" viewBox="0 0 1080 2039" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="2033" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">디지털 도어락 교체 전 확인할 것</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">형태</text>
+<text x="134" y="371" font-size="39" fill="#333333">손잡이와 한 몸인 주키형인지, 손잡이 위에 따로</text>
+<text x="134" y="423" font-size="39" fill="#333333">다는 보조키형인지 지금 것과 같은 형태로 봐요.</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">문 두께</text>
+<text x="134" y="593" font-size="39" fill="#333333">문 옆면에서 두께를 재고 제품의 적용 범위 안인지</text>
+<text x="134" y="645" font-size="39" fill="#333333">확인해요.</text>
+<rect x="64" y="675" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="715" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="763" font-size="48" font-weight="700" fill="#111111">기존 구멍</text>
+<text x="134" y="815" font-size="39" fill="#333333">지금 도어락을 떼지 않아도 안쪽 몸체의 크기와</text>
+<text x="134" y="867" font-size="39" fill="#333333">나사 위치를 재 두면 호환 여부를 물어볼 수</text>
+<text x="134" y="919" font-size="39" fill="#333333">있어요.</text>
+<rect x="64" y="949" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="989" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1037" font-size="48" font-weight="700" fill="#111111">열리는 방향</text>
+<text x="134" y="1089" font-size="39" fill="#333333">문이 안으로 열리는지 밖으로 열리는지, 경첩이</text>
+<text x="134" y="1141" font-size="39" fill="#333333">어느 쪽인지 적어 둬요.</text>
+<rect x="64" y="1171" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1211" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1259" font-size="48" font-weight="700" fill="#111111">여는 방식</text>
+<text x="134" y="1311" font-size="39" fill="#333333">번호, 카드, 지문, 휴대폰 중 가족이 실제로 쓸</text>
+<text x="134" y="1363" font-size="39" fill="#333333">방식을 골라요.</text>
+<rect x="64" y="1393" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1433" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1481" font-size="48" font-weight="700" fill="#111111">화재 대비</text>
+<text x="134" y="1533" font-size="39" fill="#333333">고온을 감지하면 잠금이 풀리는 기능이 표기돼</text>
+<text x="134" y="1585" font-size="39" fill="#333333">있는지 확인해요.</text>
+<rect x="64" y="1615" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1655" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1703" font-size="48" font-weight="700" fill="#111111">비상 전원</text>
+<text x="134" y="1755" font-size="39" fill="#333333">방전됐을 때 바깥에서 전원을 대는 방식이</text>
+<text x="134" y="1807" font-size="39" fill="#333333">무엇인지 봐요.</text>
+<text x="134" y="1889" font-size="30" fill="#3D3D3D">외 2가지는 본문 표에서</text>
+<rect x="64" y="1929" width="952" height="2" fill="#111111"/>
+<text x="64" y="1985" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1985" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
