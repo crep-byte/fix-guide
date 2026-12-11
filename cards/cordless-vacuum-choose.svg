@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2005" viewBox="0 0 1080 2005" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1999" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">무선청소기 흡입력 표기 읽는 법과</text>
+<text x="64" y="260" font-size="52" font-weight="700" fill="#111111">배터리 교체 가능 여부</text>
+<rect x="64" y="296" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="341" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="389" font-size="48" font-weight="700" fill="#111111">흡입력 단위</text>
+<text x="134" y="441" font-size="39" fill="#333333">같은 단위끼리 비교해요. 소비전력을 흡입력처럼</text>
+<text x="134" y="493" font-size="39" fill="#333333">적은 것은 아닌지 봐요.</text>
+<rect x="64" y="523" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="563" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="611" font-size="48" font-weight="700" fill="#111111">사용 시간</text>
+<text x="134" y="663" font-size="39" fill="#333333">일반 모드와 강 모드 시간이 따로 적혀 있어요.</text>
+<text x="134" y="715" font-size="39" fill="#333333">주로 쓸 모드 기준으로 봐요.</text>
+<rect x="64" y="745" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="785" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="833" font-size="48" font-weight="700" fill="#111111">배터리 방식</text>
+<text x="134" y="885" font-size="39" fill="#333333">손으로 빼서 바꿀 수 있는지, 여분 배터리를 따로</text>
+<text x="134" y="937" font-size="39" fill="#333333">살 수 있는지 확인해요.</text>
+<rect x="64" y="967" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1007" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1055" font-size="48" font-weight="700" fill="#111111">무게와 무게중심</text>
+<text x="134" y="1107" font-size="39" fill="#333333">본체 무게만이 아니라 손잡이 쪽이 무거운지,</text>
+<text x="134" y="1159" font-size="39" fill="#333333">아래쪽이 무거운지 봐요.</text>
+<rect x="64" y="1189" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1229" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1277" font-size="48" font-weight="700" fill="#111111">필터</text>
+<text x="134" y="1329" font-size="39" fill="#333333">물세척 여부와 교체 필터를 따로 살 수 있는지</text>
+<text x="134" y="1381" font-size="39" fill="#333333">확인해요.</text>
+<rect x="64" y="1411" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1451" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1499" font-size="48" font-weight="700" fill="#111111">먼지통</text>
+<text x="134" y="1551" font-size="39" fill="#333333">용량과 비우는 방식, 통째로 씻을 수 있는지 봐요.</text>
+<rect x="64" y="1581" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1621" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1669" font-size="48" font-weight="700" fill="#111111">브러시</text>
+<text x="134" y="1721" font-size="39" fill="#333333">마루용, 카펫용, 틈새용 등 우리 집 바닥에 맞는</text>
+<text x="134" y="1773" font-size="39" fill="#333333">구성이 들어 있는지 봐요.</text>
+<text x="134" y="1855" font-size="30" fill="#3D3D3D">외 2가지는 본문 표에서</text>
+<rect x="64" y="1895" width="952" height="2" fill="#111111"/>
+<text x="64" y="1951" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1951" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
