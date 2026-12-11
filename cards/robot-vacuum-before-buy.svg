@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2057" viewBox="0 0 1080 2057" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="2051" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">로봇청소기 사기 전에 집 구조부터</text>
+<text x="64" y="260" font-size="52" font-weight="700" fill="#111111">보세요</text>
+<rect x="64" y="296" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="341" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="389" font-size="48" font-weight="700" fill="#111111">넘을 수 있는 높이</text>
+<text x="134" y="441" font-size="39" fill="#333333">우리 집에서 가장 높은 문턱보다 여유가 있는지</text>
+<text x="134" y="493" font-size="39" fill="#333333">봐요.</text>
+<rect x="64" y="523" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="563" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="611" font-size="48" font-weight="700" fill="#111111">본체 높이</text>
+<text x="134" y="663" font-size="39" fill="#333333">위로 솟은 센서까지 포함한 높이가 가구 아래</text>
+<text x="134" y="715" font-size="39" fill="#333333">틈보다 낮은지 확인해요.</text>
+<rect x="64" y="745" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="785" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="833" font-size="48" font-weight="700" fill="#111111">길 찾는 방식</text>
+<text x="134" y="885" font-size="39" fill="#333333">집 지도를 만들어 구역을 나눠 청소하는지,</text>
+<text x="134" y="937" font-size="39" fill="#333333">장애물을 알아보고 피하는 기능이 있는지 봐요.</text>
+<rect x="64" y="967" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1007" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1055" font-size="48" font-weight="700" fill="#111111">금지 구역 설정</text>
+<text x="134" y="1107" font-size="39" fill="#333333">앱에서 들어가지 않을 곳을 지정할 수 있는지</text>
+<text x="134" y="1159" font-size="39" fill="#333333">확인해요.</text>
+<rect x="64" y="1189" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1229" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1277" font-size="48" font-weight="700" fill="#111111">물걸레 기능</text>
+<text x="134" y="1329" font-size="39" fill="#333333">걸레를 직접 빨아야 하는지, 충전대가 빨아</text>
+<text x="134" y="1381" font-size="39" fill="#333333">주는지에 따라 관리 부담이 크게 달라요.</text>
+<rect x="64" y="1411" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1451" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1499" font-size="48" font-weight="700" fill="#111111">먼지 비움</text>
+<text x="134" y="1551" font-size="39" fill="#333333">먼지통을 직접 비우는지, 충전대가 모아 주는지</text>
+<text x="134" y="1603" font-size="39" fill="#333333">봐요. 먼지 봉투는 소모품이에요.</text>
+<rect x="64" y="1633" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1673" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1721" font-size="48" font-weight="700" fill="#111111">충전대 크기</text>
+<text x="134" y="1773" font-size="39" fill="#333333">걸레 세척과 먼지 비움까지 하는 충전대는 크고,</text>
+<text x="134" y="1825" font-size="39" fill="#333333">물통 관리가 필요해요.</text>
+<text x="134" y="1907" font-size="30" fill="#3D3D3D">외 2가지는 본문 표에서</text>
+<rect x="64" y="1947" width="952" height="2" fill="#111111"/>
+<text x="64" y="2003" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="2003" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
