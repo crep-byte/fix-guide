@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2109" viewBox="0 0 1080 2109" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="2103" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">가정용 커피머신 캡슐·반자동·전자동</text>
+<text x="64" y="260" font-size="52" font-weight="700" fill="#111111">차이와 관리 부담</text>
+<rect x="64" y="296" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="341" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="389" font-size="48" font-weight="700" fill="#111111">방식</text>
+<text x="134" y="441" font-size="39" fill="#333333">편한 것이 우선이면 캡슐형, 직접 조절하고 싶으면</text>
+<text x="134" y="493" font-size="39" fill="#333333">반자동형, 원두로 편하게 마시려면</text>
+<text x="134" y="545" font-size="39" fill="#333333">전자동형이에요.</text>
+<rect x="64" y="575" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="615" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="663" font-size="48" font-weight="700" fill="#111111">캡슐 규격</text>
+<text x="134" y="715" font-size="39" fill="#333333">캡슐형은 쓸 수 있는 캡슐 규격이 정해져 있어요.</text>
+<text x="134" y="767" font-size="39" fill="#333333">구하기 쉬운 규격인지 봐요.</text>
+<rect x="64" y="797" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="837" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="885" font-size="48" font-weight="700" fill="#111111">그라인더</text>
+<text x="134" y="937" font-size="39" fill="#333333">반자동형은 그라인더가 들어 있는지, 따로 사야</text>
+<text x="134" y="989" font-size="39" fill="#333333">하는지 확인해요.</text>
+<rect x="64" y="1019" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1059" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1107" font-size="48" font-weight="700" fill="#111111">우유 거품</text>
+<text x="134" y="1159" font-size="39" fill="#333333">스팀 막대인지, 우유통을 꽂는 자동 방식인지에</text>
+<text x="134" y="1211" font-size="39" fill="#333333">따라 세척 방법이 달라요.</text>
+<rect x="64" y="1241" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1281" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1329" font-size="48" font-weight="700" fill="#111111">물통 용량</text>
+<text x="134" y="1381" font-size="39" fill="#333333">하루에 내리는 잔 수에 비해 너무 작지 않은지,</text>
+<text x="134" y="1433" font-size="39" fill="#333333">빼기 쉬운 위치인지 봐요.</text>
+<rect x="64" y="1463" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1503" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1551" font-size="48" font-weight="700" fill="#111111">크기와 예열</text>
+<text x="134" y="1603" font-size="39" fill="#333333">본체 폭과 깊이, 켜고 나서 내릴 수 있을 때까지</text>
+<text x="134" y="1655" font-size="39" fill="#333333">걸리는 시간을 확인해요.</text>
+<rect x="64" y="1685" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1725" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1773" font-size="48" font-weight="700" fill="#111111">세척 부품</text>
+<text x="134" y="1825" font-size="39" fill="#333333">물받이, 찌꺼기통, 추출부가 분리돼 물로 씻을 수</text>
+<text x="134" y="1877" font-size="39" fill="#333333">있는지 봐요.</text>
+<text x="134" y="1959" font-size="30" fill="#3D3D3D">외 1가지는 본문 표에서</text>
+<rect x="64" y="1999" width="952" height="2" fill="#111111"/>
+<text x="64" y="2055" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="2055" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
