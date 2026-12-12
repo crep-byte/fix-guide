@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1935" viewBox="0 0 1080 1935" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif" role="img" aria-label="생활 해결 가이드 체크리스트 카드">
+<rect x="3" y="3" width="1074" height="1929" rx="24" fill="#FFFFFF" stroke="#E4E2DC" stroke-width="4"/>
+<text x="64" y="94" font-size="36" font-weight="700" fill="#08573E">고를 때 체크리스트</text>
+<text x="64" y="190" font-size="52" font-weight="700" fill="#111111">블루투스 스피커 출력·방수 등급 읽는 법</text>
+<rect x="64" y="226" width="952" height="3" fill="#1B1C1E"/>
+<rect x="66" y="271" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="319" font-size="48" font-weight="700" fill="#111111">출력 표기</text>
+<text x="134" y="371" font-size="39" fill="#333333">정격 출력인지 최대 출력인지 확인하고 같은</text>
+<text x="134" y="423" font-size="39" fill="#333333">기준끼리 비교해요.</text>
+<rect x="64" y="453" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="493" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="541" font-size="48" font-weight="700" fill="#111111">크기와 무게</text>
+<text x="134" y="593" font-size="39" fill="#333333">들고 다닐 거라면 가방에 들어가는 크기인지,</text>
+<text x="134" y="645" font-size="39" fill="#333333">손잡이나 끈이 있는지 봐요.</text>
+<rect x="64" y="675" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="715" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="763" font-size="48" font-weight="700" fill="#111111">방수 등급</text>
+<text x="134" y="815" font-size="39" fill="#333333">욕실·야외용이면 뒤 숫자를, 모래와 흙이 있는</text>
+<text x="134" y="867" font-size="39" fill="#333333">곳이면 앞 숫자도 확인해요.</text>
+<rect x="64" y="897" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="937" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="985" font-size="48" font-weight="700" fill="#111111">사용 시간</text>
+<text x="134" y="1037" font-size="39" fill="#333333">대개 중간 음량 기준이에요. 크게 틀면 표기보다</text>
+<text x="134" y="1089" font-size="39" fill="#333333">짧아져요.</text>
+<rect x="64" y="1119" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1159" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1207" font-size="48" font-weight="700" fill="#111111">충전 단자</text>
+<text x="134" y="1259" font-size="39" fill="#333333">휴대폰 충전기와 함께 쓸 수 있는 단자인지 봐요.</text>
+<rect x="64" y="1289" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1329" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1377" font-size="48" font-weight="700" fill="#111111">두 대 연결</text>
+<text x="134" y="1429" font-size="39" fill="#333333">같은 제품 두 대를 좌우로 묶는 기능이 필요한지</text>
+<text x="134" y="1481" font-size="39" fill="#333333">정해요.</text>
+<rect x="64" y="1511" width="952" height="2" fill="#E4E2DC"/>
+<rect x="66" y="1551" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#1B1C1E" stroke-width="3"/>
+<text x="134" y="1599" font-size="48" font-weight="700" fill="#111111">선 연결</text>
+<text x="134" y="1651" font-size="39" fill="#333333">블루투스가 없는 기기에 꽂을 단자가 있는지</text>
+<text x="134" y="1703" font-size="39" fill="#333333">확인해요.</text>
+<text x="134" y="1785" font-size="30" fill="#3D3D3D">외 2가지는 본문 표에서</text>
+<rect x="64" y="1825" width="952" height="2" fill="#111111"/>
+<text x="64" y="1881" font-size="34" fill="#333333">쿠팡에서 비교할 때 이 표기를 확인하세요</text>
+<text x="1016" y="1881" font-size="34" font-weight="700" fill="#111111" text-anchor="end">duruguide.com</text>
+</svg>
